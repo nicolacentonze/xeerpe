@@ -177,9 +177,9 @@ const amberSteps: ChainStep[] = [
 ]
 
 export const chains: Chain[] = [
+    { id: 'neon', name: 'Neon', steps: neonSteps },
     { id: 'amber', name: 'Amber', steps: amberSteps },
     { id: 'aurora', name: 'Aurora', steps: auroraSteps },
-    { id: 'neon', name: 'Neon', steps: neonSteps },
     { id: 'polka', name: 'Polka', steps: polkaSteps },
 ]
 

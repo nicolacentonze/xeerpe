@@ -8,6 +8,7 @@ import ChainSteps from '@cmp/home/chainSteps/chainSteps.tsx'
 import PresetBento from '@cmp/home/presetBento/presetBento.tsx'
 import UiExamples from '@cmp/home/uiExamples/uiExamples.tsx'
 import DotDivider from '@cmp/home/dotDivider/dotDivider.tsx'
+import Ecosystem from '@cmp/home/ecosystem/ecosystem.tsx'
 import { Builder, presetNames } from 'xeerpe'
 import Link from 'next/link'
 import { serializeJsonLd, websiteJsonLd } from '@/src/config/site.ts'
@@ -98,26 +99,43 @@ const Page = () => {
                     <UiExamples />
                 </section>
 
-                <section className={classes.cta} style={ctaBackground}>
-                    <div className={classes.ctaLogoStage}>
-                        <Image className={classes.ctaLogo} src={xeerpeLogo} alt="" aria-hidden="true" />
-                    </div>
-                    <div className={classes.ctaContent}>
-                        <h2 className={classes.ctaTitle}>craft().chain().done()</h2>
-                        <p className={classes.ctaText}>
-                            Zero dependencies, any framework.
-                            <br />
-                            Install it and write your first chain in a minute.
-                        </p>
-                        <div className={classes.actions}>
-                            <LinkButton href={'/guide/usage'}>Read the usage guide</LinkButton>
-                            <LinkButton href={'/playground'} variant="accent">
-                                <PlayIcon />
-                                Play with xeerpe
-                            </LinkButton>
+                <DotDivider />
+
+                <section className={classes.section}>
+                    <header className={classes.sectionHeader}>
+                        <h2 className={classes.sectionTitle}>Chain it everywhere</h2>
+                        <p className={classes.sectionText}>xeerpe for the web, SwiftUI and Gleam. Same philosophy, native APIs.</p>
+                    </header>
+                    <div className={classes.family}>
+                        <div className={classes.cta} style={ctaBackground}>
+                            <div className={classes.ctaLogoStage}>
+                                <Image className={classes.ctaLogo} src={xeerpeLogo} alt="" aria-hidden="true" />
+                            </div>
+                            <div className={classes.ctaContent}>
+                                <h3 className={classes.ctaTitle}>craft().chain().done()</h3>
+                                <p className={classes.ctaText}>
+                                    Zero dependencies, any framework.
+                                    <br />
+                                    Install it and write your first chain in a minute.
+                                </p>
+                                <p className={classes.ctaAuthor}>
+                                    By{' '}
+                                    <Link href="https://github.com/nicolacentonze" target="_blank" rel="noopener noreferrer">
+                                        Nicola Centonze<span className="sr-only"> (opens in a new tab)</span>
+                                    </Link>
+                                </p>
+                                <div className={classes.actions}>
+                                    <LinkButton href={'/guide/usage'}>Read the usage guide</LinkButton>
+                                    <LinkButton href={'/playground'} variant="accent">
+                                        <PlayIcon />
+                                        Play with xeerpe
+                                    </LinkButton>
+                                </div>
+                            </div>
+                            <div className={classes.joke}>Yes, this background is made with xeerpe too :)</div>
                         </div>
+                        <Ecosystem />
                     </div>
-                    <div className={classes.joke}>Yes, this background is made with xeerpe too :)</div>
                 </section>
 
                 <div className={classes.creditsSection}>

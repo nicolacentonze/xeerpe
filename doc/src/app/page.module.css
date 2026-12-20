@@ -266,13 +266,18 @@
     justify-content: center;
 }
 
+.family {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
 .cta {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     align-items: center;
     gap: 2rem 3rem;
     width: 100%;
-    margin-top: 3rem;
     padding: 4rem 3rem;
     border-radius: var(--radius-2xl);
     box-sizing: border-box;
@@ -308,7 +313,6 @@
 @media (max-width: 900px) {
     .cta {
         grid-template-columns: minmax(0, 1fr);
-        margin-top: 2rem;
         padding: 3rem 1.5rem;
     }
 
@@ -340,9 +344,36 @@
 
 .ctaText {
     max-width: 560px;
-    margin: 0 0 0.5rem;
+    margin: 0;
     line-height: 1.6;
     color: var(--text-muted);
+}
+
+.ctaAuthor {
+    margin: -0.5rem 0 0.5rem;
+    font-size: 0.9rem;
+    color: var(--text-subtle);
+
+    a {
+        color: var(--text-muted) !important;
+        text-decoration: underline;
+        text-decoration-color: rgba(255, 255, 255, 0.3);
+        text-underline-offset: 3px;
+        transition:
+            color 0.15s ease,
+            text-decoration-color 0.15s ease;
+
+        &:hover {
+            color: var(--text-strong) !important;
+            text-decoration-color: currentColor;
+        }
+
+        &:focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: 3px;
+            border-radius: 2px;
+        }
+    }
 }
 
 .creditsSection {
