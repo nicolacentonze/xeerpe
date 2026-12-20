@@ -104,7 +104,7 @@ const Page = () => {
                 <section className={classes.section}>
                     <header className={classes.sectionHeader}>
                         <h2 className={classes.sectionTitle}>Chain it everywhere</h2>
-                        <p className={classes.sectionText}>xeerpe for the web, SwiftUI and Gleam. Same philosophy, native APIs.</p>
+                        <p className={classes.sectionText}>xeerpe for JS/TS, SwiftUI and Gleam. Same philosophy, native APIs.</p>
                     </header>
                     <div className={classes.family}>
                         <div className={classes.cta} style={ctaBackground}>
