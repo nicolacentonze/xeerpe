@@ -272,6 +272,18 @@
     gap: 1.25rem;
 }
 
+.familyLabel {
+    margin: 0;
+    font-size: 1.05rem;
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--text-strong);
+}
+
+.familyLabelSpaced {
+    margin-top: 1.5rem;
+}
+
 .cta {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);

@@ -107,6 +107,7 @@ const Page = () => {
                         <p className={classes.sectionText}>xeerpe for JS/TS, SwiftUI and Gleam. Same philosophy, native APIs.</p>
                     </header>
                     <div className={classes.family}>
+                        <h3 className={classes.familyLabel}>The original</h3>
                         <div className={classes.cta} style={ctaBackground}>
                             <div className={classes.ctaLogoStage}>
                                 <Image className={classes.ctaLogo} src={xeerpeLogo} alt="" aria-hidden="true" />
@@ -134,6 +135,7 @@ const Page = () => {
                             </div>
                             <div className={classes.joke}>Yes, this background is made with xeerpe too :)</div>
                         </div>
+                        <h3 className={`${classes.familyLabel} ${classes.familyLabelSpaced}`}>The family</h3>
                         <Ecosystem />
                     </div>
                 </section>

@@ -43,24 +43,26 @@ const Ecosystem = () => (
         {packages.map((pkg) => (
             <article key={pkg.name} className={classes.card}>
                 <span className={classes.iconWrap} aria-hidden="true">
-                    <Image className={classes.icon} src={pkg.icon} alt="" width={72} height={72} />
+                    <Image className={classes.icon} src={pkg.icon} alt="" width={48} height={48} />
                 </span>
-                <p className={classes.platform}>{pkg.platform}</p>
-                <h3 className={classes.name}>{pkg.name}</h3>
-                <p className={classes.description}>{pkg.description}</p>
-                <p className={classes.author}>
-                    By{' '}
-                    <a href={pkg.author.href} target="_blank" rel="noopener noreferrer">
-                        {pkg.author.name}
-                        <span className="sr-only"> (opens in a new tab)</span>
-                    </a>
-                </p>
-                <div className={classes.links}>
-                    {pkg.links.map((link) => (
-                        <LinkButton key={link.href} href={link.href} external>
-                            {link.label}
-                        </LinkButton>
-                    ))}
+                <div className={classes.body}>
+                    <p className={classes.platform}>{pkg.platform}</p>
+                    <h4 className={classes.name}>{pkg.name}</h4>
+                    <p className={classes.description}>{pkg.description}</p>
+                    <p className={classes.author}>
+                        By{' '}
+                        <a href={pkg.author.href} target="_blank" rel="noopener noreferrer">
+                            {pkg.author.name}
+                            <span className="sr-only"> (opens in a new tab)</span>
+                        </a>
+                    </p>
+                    <div className={classes.links}>
+                        {pkg.links.map((link) => (
+                            <LinkButton key={link.href} href={link.href} size="sm" external>
+                                {link.label}
+                            </LinkButton>
+                        ))}
+                    </div>
                 </div>
             </article>
         ))}
