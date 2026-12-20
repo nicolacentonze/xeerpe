@@ -43,7 +43,7 @@ const Ecosystem = () => (
         {packages.map((pkg) => (
             <article key={pkg.name} className={classes.card}>
                 <span className={classes.iconWrap} aria-hidden="true">
-                    <Image className={classes.icon} src={pkg.icon} alt="" width={48} height={48} />
+                    <Image className={classes.icon} src={pkg.icon} alt="" width={60} height={60} />
                 </span>
                 <div className={classes.body}>
                     <p className={classes.platform}>{pkg.platform}</p>
