@@ -10,7 +10,7 @@ Every method returns the builder, so calls chain. Shortcut methods take optional
 | --- | --- |
 | `linearGradient / radialGradient / conicGradient / meshGradient` | LinearGradientOptions / RadialGradientOptions / ConicGradientOptions / MeshGradientOptions (required) |
 | `gradient(type, options)` | GradientOptions |
-| `dots / grid / stars / rays / lines` | DotsOptions / GridOptions / StarsOptions / RaysOptions / LinesOptions (optional) |
+| `dots / grid / stars / rays / lines / waves` | DotsOptions / GridOptions / StarsOptions / RaysOptions / LinesOptions / WavesOptions (optional) |
 | `noise / vignette / grain / glow` | NoiseOptions / VignetteOptions / GrainOptions / GlowOptions (optional) |
 | `blur` | BlurOptions (optional) |
 | `pulse / rotate / breathe / aurora / shimmer / liquid / plasma / float / drift` | AnimationOptions (optional) |
@@ -76,7 +76,7 @@ export interface MeshGradientOptions extends GradientBase {
 ### pattern.ts
 
 ```ts
-export type PatternType = 'dots' | 'grid' | 'stars' | 'rays' | 'lines'
+export type PatternType = 'dots' | 'grid' | 'stars' | 'rays' | 'lines' | 'waves'
 
 export interface PatterBaseOptions {
     color?: string
@@ -114,7 +114,13 @@ export interface LinesOptions extends PatterBaseOptions {
     spacing?: string
 }
 
-export type PatternOptions = DotsOptions | GridOptions | StarsOptions | RaysOptions | LinesOptions
+export interface WavesOptions extends PatterBaseOptions {
+    angle?: string
+    spacing?: string
+    amplitude?: string
+}
+
+export type PatternOptions = DotsOptions | GridOptions | StarsOptions | RaysOptions | LinesOptions | WavesOptions
 ```
 
 ### effects.ts

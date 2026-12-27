@@ -568,6 +568,66 @@ export const demos = {
             })
             .toStyle(),
 
+    'waves-basic': () =>
+        new Builder()
+            .linearGradient({
+                from: '#0c4a6e',
+                to: '#082f49',
+            })
+            .waves({
+                color: '#7dd3fc',
+                opacity: 0.35,
+            })
+            .toStyle(),
+
+    'waves-bold': () =>
+        new Builder()
+            .linearGradient({
+                from: '#fb7185',
+                to: '#f59e0b',
+            })
+            .waves({
+                color: '#ffffff',
+                size: '60px',
+                amplitude: '12px',
+                spacing: '28px',
+                strokeWidth: '10px',
+                opacity: 0.25,
+            })
+            .toStyle(),
+
+    'waves-tilted': () =>
+        new Builder()
+            .linearGradient({
+                from: '#312e81',
+                to: '#1e1b4b',
+            })
+            .waves({
+                color: '#a5b4fc',
+                angle: '-30deg',
+                size: '50px',
+                amplitude: '6px',
+                opacity: 0.35,
+            })
+            .toStyle(),
+
+    'waves-flowing': () =>
+        new Builder()
+            .linearGradient({
+                from: '#134e4a',
+                to: '#042f2e',
+                direction: 'to bottom',
+            })
+            .waves({
+                color: '#5eead4',
+                size: '80px',
+                amplitude: '8px',
+                spacing: '24px',
+                opacity: 0.3,
+            })
+            .drift({ duration: '30s', target: 'patterns' })
+            .toStyle(),
+
     'pulse-glow': () =>
         new Builder()
             .radialGradient({

@@ -1,8 +1,8 @@
-Patterns draw a repeated motif over the background, such as dots, grid lines, stars, rays or parallel lines. This page documents every pattern, its options and how patterns stack with other layers.
+Patterns draw a repeated motif over the background, such as dots, grid lines, stars, rays, parallel lines or waves. This page documents every pattern, its options and how patterns stack with other layers.
 
 ## Overview
 
-xeerpe ships five patterns: `dots`, `grid`, `stars`, `rays` and `lines`. The first three are drawn as lightweight SVG tiles, while `rays` is a repeating conic gradient that radiates from a point and `lines` is a repeating linear gradient. Every option is optional.
+xeerpe ships six patterns: `dots`, `grid`, `stars`, `rays`, `lines` and `waves`. `dots`, `grid`, `stars` and `waves` are drawn as lightweight SVG tiles, while `rays` is a repeating conic gradient that radiates from a point and `lines` is a repeating linear gradient. Every option is optional.
 
 ```ts
 import { Builder } from 'xeerpe'
@@ -33,7 +33,7 @@ These options work the same way in every pattern.
 
 <Prop name="color" type="string" defaultValue="'#000000'">
 
-    The color of the dots, lines, stars or rays. The pattern `opacity` is applied to hex, `rgb()` and `hsl()` colors. Any other format, such as a named color or `rgba()`, is used as it is and ignores `opacity`. For 8-digit hex colors, the alpha channel of the color wins over `opacity`.
+    The color of the dots, lines, stars, rays or waves. The pattern `opacity` is applied to hex, `rgb()` and `hsl()` colors. Any other format, such as a named color or `rgba()`, is used as it is and ignores `opacity`. For 8-digit hex colors, the alpha channel of the color wins over `opacity`.
 
 </Prop>
 
@@ -507,6 +507,142 @@ new Builder()
 
 ---
 
+## Waves
+
+Rows of waves at any angle, from gentle ripples to deep curves. You choose the direction of the waves and how long, how high and how far apart they are.
+
+To make the waves flow, add `shimmer`, `drift` or `liquid` with `target: 'patterns'`.
+
+### Options
+
+<Prop name="angle" type="string" defaultValue="'0deg'">
+
+    The direction of the waves, as a CSS angle such as `'30deg'` or `'0.25turn'`. Waves are horizontal at `'0deg'` and turn clockwise, so `'90deg'` gives vertical waves. An invalid angle falls back to `'0deg'`. At an angle, the length and the alignment of the waves are adjusted slightly so the pattern repeats without seams.
+
+</Prop>
+
+<Prop name="size" type="string" defaultValue="'40px'">
+
+    The length of one full wave, from crest to crest.
+
+</Prop>
+
+<Prop name="amplitude" type="string" defaultValue="'5px'">
+
+    How far each wave rises and falls from its middle line. The full height of a wave is twice this value.
+
+</Prop>
+
+<Prop name="spacing" type="string" defaultValue="'20px'">
+
+    The distance between the middle lines of neighboring waves.
+
+</Prop>
+
+<Prop name="strokeWidth" type="string" defaultValue="'2px'">
+
+    The thickness of the waves. Only the number is used, measured in the same unit as `size`.
+
+</Prop>
+
+<Prop name="opacity" type="number" defaultValue="0.15">
+
+    Opacity of the waves, from `0` to `1`. See `color` for the color formats it applies to.
+
+</Prop>
+
+### Examples
+
+#### Ripples
+
+With the defaults, `waves()` draws gentle ripples. Here only the color and the opacity change.
+
+<XeerpeDemo example="waves-basic" />
+
+```ts
+new Builder()
+  .linearGradient({
+    from: '#0c4a6e',
+    to: '#082f49',
+  })
+  .waves({
+    color: '#7dd3fc',
+    opacity: 0.35,
+  })
+  .toStyle()
+```
+
+#### Bold waves
+
+Raise `amplitude` and `strokeWidth` for a bold, graphic look.
+
+<XeerpeDemo example="waves-bold" />
+
+```ts
+new Builder()
+  .linearGradient({
+    from: '#fb7185',
+    to: '#f59e0b',
+  })
+  .waves({
+    color: '#ffffff',
+    size: '60px',
+    amplitude: '12px',
+    spacing: '28px',
+    strokeWidth: '10px',
+    opacity: 0.25,
+  })
+  .toStyle()
+```
+
+#### Tilted waves
+
+Set `angle` to turn the waves in any direction.
+
+<XeerpeDemo example="waves-tilted" />
+
+```ts
+new Builder()
+  .linearGradient({
+    from: '#312e81',
+    to: '#1e1b4b',
+  })
+  .waves({
+    color: '#a5b4fc',
+    angle: '-30deg',
+    size: '50px',
+    amplitude: '6px',
+    opacity: 0.35,
+  })
+  .toStyle()
+```
+
+#### Flowing waves
+
+Add `drift` with `target: 'patterns'` to move the waves over a still gradient.
+
+<XeerpeDemo example="waves-flowing" />
+
+```ts
+new Builder()
+  .linearGradient({
+    from: '#134e4a',
+    to: '#042f2e',
+    direction: 'to bottom',
+  })
+  .waves({
+    color: '#5eead4',
+    size: '80px',
+    amplitude: '8px',
+    spacing: '24px',
+    opacity: 0.3,
+  })
+  .drift({ duration: '30s', target: 'patterns' })
+  .toStyle()
+```
+
+---
+
 ## Combining patterns
 
 A single chain can contain several patterns. Add the one that should be on top first. A large, faint grid mixed with small dots adds depth without competing for attention.
@@ -545,7 +681,7 @@ new Builder()
 ## Types reference
 
 ```ts
-type PatternType = 'dots' | 'grid' | 'stars' | 'rays' | 'lines'
+type PatternType = 'dots' | 'grid' | 'stars' | 'rays' | 'lines' | 'waves'
 
 interface PatterBaseOptions {
   color?: string
@@ -583,10 +719,17 @@ interface LinesOptions extends PatterBaseOptions {
   spacing?: string
 }
 
+interface WavesOptions extends PatterBaseOptions {
+  angle?: string
+  spacing?: string
+  amplitude?: string
+}
+
 type PatternOptions =
   | DotsOptions
   | GridOptions
   | StarsOptions
   | RaysOptions
   | LinesOptions
+  | WavesOptions
 ```

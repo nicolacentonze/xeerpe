@@ -203,6 +203,22 @@ export const playgroundMethods: Method[] = [
         ],
     },
     {
+        name: 'waves',
+        label: 'Waves',
+        group: 'pattern',
+        fields: [
+            { key: 'color', label: 'Color', kind: 'color', initial: '#ffffff', fallback: '#000000' },
+            { key: 'background', label: 'Background', kind: 'color', fallback: 'transparent' },
+            { key: 'angle', label: 'Angle', kind: 'text', fallback: '0deg' },
+            { key: 'size', label: 'Wave length', kind: 'text', fallback: '40px' },
+            { key: 'amplitude', label: 'Amplitude', kind: 'text', fallback: '5px' },
+            { key: 'spacing', label: 'Spacing', kind: 'text', fallback: '20px' },
+            { key: 'strokeWidth', label: 'Line width', kind: 'text', fallback: '2px', advanced: true },
+            opacity,
+            backgroundSize,
+        ],
+    },
+    {
         name: 'noise',
         label: 'Noise',
         group: 'effect',

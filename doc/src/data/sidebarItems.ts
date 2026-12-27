@@ -55,7 +55,7 @@ export const sidebarElements: SidebarGroup[] = [
                 title: 'Patterns',
                 slug: 'patterns',
                 description:
-                    'Add dots, grids, star fields, sunburst rays and angled lines as pattern styles over your CSS backgrounds ' +
+                    'Add dots, grids, star fields, sunburst rays, angled lines and waves as pattern styles over your CSS backgrounds ' +
                     'with xeerpe. Pattern options, examples and layering.',
                 updatedAt: '2026-10-08',
             },

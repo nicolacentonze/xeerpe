@@ -133,7 +133,7 @@ const randomBase = (): Layer => {
 }
 
 const randomPattern = (): Layer => {
-    const kind = pick(['dots', 'grid', 'stars', 'rays', 'lines'])
+    const kind = pick(['dots', 'grid', 'stars', 'rays', 'lines', 'waves'])
     const common = { color: pick(['#ffffff', randomColor([60, 80])]), opacity: round(random(0.05, 0.25), 2) }
 
     if (kind === 'dots') return randomLayer(kind, { ...common, size: `${round(random(10, 28))}px` })
@@ -145,6 +145,15 @@ const randomPattern = (): Layer => {
             angle: `${round(random(0, 180))}deg`,
             strokeWidth: `${round(random(1, 6))}px`,
             spacing: `${round(random(12, 32))}px`,
+        })
+    }
+    if (kind === 'waves') {
+        return randomLayer(kind, {
+            ...common,
+            angle: `${round(random(-90, 90))}deg`,
+            size: `${round(random(30, 90))}px`,
+            amplitude: `${round(random(3, 12))}px`,
+            spacing: `${round(random(16, 36))}px`,
         })
     }
     return randomLayer(kind, { ...common, count: round(random(6, 24)) })
