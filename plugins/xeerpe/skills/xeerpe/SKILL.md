@@ -1,6 +1,6 @@
 ---
 name: xeerpe
-description: Build CSS backgrounds and gradient text with the xeerpe TypeScript library (chainable Builder, 229 presets). Use when the user wants layered or mesh gradients, grain/noise/vignette/glow, dots/grid/stars/rays patterns, animated gradient backgrounds, gradient text, or mentions xeerpe. Not for a single static linear-gradient, which plain CSS handles better.
+description: Build CSS backgrounds and gradient text with the xeerpe TypeScript library (chainable Builder, 330 presets). Use when the user wants layered or mesh gradients, grain/noise/vignette/glow, dots/grid/stars/rays patterns, animated gradient backgrounds, gradient text, or mentions xeerpe. Not for a single static linear-gradient, which plain CSS handles better.
 ---
 
 # xeerpe

@@ -184,12 +184,12 @@ export const chains: Chain[] = [
 ]
 
 export const bentoPresets: BentoItem[] = [
-    { name: 'milky-way', category: 'Space', size: 'large' },
-    { name: 'rose-gold', category: 'Metals', size: 'small' },
-    { name: 'emerald', category: 'Gems', size: 'small' },
-    { name: 'laser', category: 'Neon', size: 'small' },
-    { name: 'cherry-blossom', category: 'Nature', size: 'small' },
-    { name: 'sunset', category: 'Sky', size: 'wide' },
-    { name: 'black-marble', category: 'Neutral', size: 'small' },
-    { name: 'blueprint', category: 'Textures', size: 'small' },
+    { name: 'planet-rise', category: 'Space', size: 'large' },
+    { name: 'halo', category: 'Neon', size: 'small' },
+    { name: 'butter-waves', category: 'Pastel', size: 'small' },
+    { name: 'silk-lines', category: 'Luxury', size: 'small' },
+    { name: 'ocean-lines', category: 'Motion', size: 'small' },
+    { name: 'shoreline', category: 'Nature', size: 'wide' },
+    { name: 'night-blinds', category: 'Moods', size: 'small' },
+    { name: 'groovy', category: 'Textures', size: 'small' },
 ]

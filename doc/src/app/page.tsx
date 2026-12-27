@@ -76,7 +76,7 @@ const Page = () => {
 
                 <section className={classes.section}>
                     <header className={classes.sectionHeader}>
-                        <h2 className={classes.sectionTitle}>Metals, gems, skies and more</h2>
+                        <h2 className={classes.sectionTitle}>Pick a preset, make it yours</h2>
                         <p className={classes.sectionText}>
                             Every preset is a regular Builder, so you can keep chaining effects, patterns and animations on top.
                         </p>

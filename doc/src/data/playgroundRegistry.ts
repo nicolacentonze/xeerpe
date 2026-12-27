@@ -14,6 +14,7 @@ const radialPointFields: Field[] = [
     { key: 'from', label: 'From', kind: 'color', initial: '#7c3aedd9' },
     { key: 'to', label: 'To', kind: 'color', initial: 'transparent' },
     { key: 'position', label: 'Position', kind: 'text', initial: '50% 50%', placeholder: 'center' },
+    { key: 'shape', label: 'Shape', kind: 'select', options: ['circle', 'ellipse'], advanced: true },
     { key: 'size', label: 'Size', kind: 'text', placeholder: 'farthest-corner', advanced: true },
     { key: 'colorFromPosition', label: 'From stop', kind: 'text', placeholder: '0%', advanced: true },
     { key: 'colorToPosition', label: 'To stop', kind: 'text', initial: '60%', placeholder: '100%', advanced: true },
@@ -114,6 +115,14 @@ export const playgroundMethods: Method[] = [
             { key: 'position', label: 'Position', kind: 'text', placeholder: 'center' },
             backgroundSize,
         ],
+        pointKey: 'colors',
+        pointLabel: 'Stop',
+        pointFields: [
+            { key: 'color', label: 'Color', kind: 'color', initial: '#f472b6' },
+            { key: 'position', label: 'Position', kind: 'text', placeholder: '50%' },
+        ],
+        initialPoints: 0,
+        minPoints: 0,
     },
     {
         name: 'meshGradient',

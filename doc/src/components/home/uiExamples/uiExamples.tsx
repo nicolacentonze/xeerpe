@@ -145,7 +145,7 @@ const examples: UiExample[] = [
         preview: (
             <div className={classes.spotlight} style={spotlightCard}>
                 <span className={classes.badge}>New</span>
-                <strong className={classes.spotlightTitle}>229 presets</strong>
+                <strong className={classes.spotlightTitle}>330 presets</strong>
                 <span className={classes.spotlightText}>One line of code each.</span>
             </div>
         ),
