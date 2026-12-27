@@ -1,5 +1,11 @@
 # xeerpe
 
+## 1.1.2
+
+### Patch Changes
+
+- [`5572899`](https://github.com/nicolacentonze/xeerpe/commit/5572899ac996a32ff3fc30baad2848d1a02e338c) Thanks [@nicolacentonze](https://github.com/nicolacentonze)! - Add 101 new presets and refine the colors of most existing ones
+
 ## 1.1.1
 
 ### Patch Changes
