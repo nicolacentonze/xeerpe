@@ -45,7 +45,7 @@ const style = new Builder()
 
 - Base color/shape: `linearGradient` (`from`/`to`, or `colors` with stop positions, `angle` or `direction`), `radialGradient`, `conicGradient`, `meshGradient`.
 - Texture: `grain`, `noise`, `vignette`, `glow`.
-- Pattern: `dots`, `grid`, `stars`, `rays`, `lines` (`angle`, `strokeWidth`, `spacing`).
+- Pattern: `dots`, `grid`, `stars`, `rays`, `lines`.
 - Blur: `blur({ type: 'backdrop' })` for frosted glass.
 - Motion: see rule 3 and the sections below.
 - Ready-made look: `Preset`, then extend.
