@@ -86,7 +86,7 @@ export const metalPresets: Record<string, PresetConfig> = {
             })
             .grain({ intensity: 0.6 })
     },
-    champagne: (builder) => {
+    'pale-gold': (builder) => {
         builder
             .meshGradient({
                 background: 'transparent',

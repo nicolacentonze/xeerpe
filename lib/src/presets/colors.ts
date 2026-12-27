@@ -97,7 +97,6 @@ export const colors = {
     jade: '#00a878',
     turquoise: '#40e0d0',
     niagara: '#06aed5',
-    tiffany: '#81d8d0',
     pine: '#01796f',
     mint: '#98ff98',
     patina: '#4e8b78',

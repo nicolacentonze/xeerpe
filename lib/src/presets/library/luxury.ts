@@ -81,7 +81,7 @@ export const luxuryPresets: Record<string, PresetConfig> = {
                 ],
             })
     },
-    'champagne-silk': (builder) => {
+    'pale-gold-silk': (builder) => {
         builder
             .linearGradient({
                 angle: '125deg',

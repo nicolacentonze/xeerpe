@@ -1,7 +1,7 @@
 import { PresetConfig } from '../../models/index.ts'
 
 export const motionPresets: Record<string, PresetConfig> = {
-    'lava-lamp': (builder) => {
+    'lava-glow': (builder) => {
         builder
             .meshGradient({
                 background: '#1b0229',
