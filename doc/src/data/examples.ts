@@ -521,6 +521,53 @@ export const demos = {
             .vignette({ intensity: 0.5, spread: 0.5 })
             .toStyle(),
 
+    'lines-basic': () =>
+        new Builder()
+            .linearGradient({
+                from: '#0f172a',
+                to: '#1e3a8a',
+            })
+            .lines({
+                color: '#bfdbfe',
+                opacity: 0.25,
+            })
+            .toStyle(),
+
+    'lines-stripes': () =>
+        new Builder()
+            .linearGradient({
+                from: '#f97316',
+                to: '#db2777',
+            })
+            .lines({
+                color: '#ffffff',
+                angle: '120deg',
+                strokeWidth: '14px',
+                spacing: '28px',
+                opacity: 0.15,
+            })
+            .toStyle(),
+
+    'lines-crosshatch': () =>
+        new Builder()
+            .linearGradient({
+                from: '#134e4a',
+                to: '#042f2e',
+            })
+            .lines({
+                color: '#5eead4',
+                angle: '30deg',
+                spacing: '16px',
+                opacity: 0.25,
+            })
+            .lines({
+                color: '#5eead4',
+                angle: '-30deg',
+                spacing: '16px',
+                opacity: 0.25,
+            })
+            .toStyle(),
+
     'pulse-glow': () =>
         new Builder()
             .radialGradient({

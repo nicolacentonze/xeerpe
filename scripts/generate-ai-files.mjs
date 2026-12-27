@@ -38,7 +38,7 @@ const api = [
             'LinearGradientOptions / RadialGradientOptions / ConicGradientOptions / MeshGradientOptions (required)',
         ],
         ['gradient(type, options)', 'GradientOptions'],
-        ['dots / grid / stars / rays', 'DotsOptions / GridOptions / StarsOptions / RaysOptions (optional)'],
+        ['dots / grid / stars / rays / lines', 'DotsOptions / GridOptions / StarsOptions / RaysOptions / LinesOptions (optional)'],
         ['noise / vignette / grain / glow', 'NoiseOptions / VignetteOptions / GrainOptions / GlowOptions (optional)'],
         ['blur', 'BlurOptions (optional)'],
         ['pulse / rotate / breathe / aurora / shimmer / liquid / plasma / float / drift', 'AnimationOptions (optional)'],

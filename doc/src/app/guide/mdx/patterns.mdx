@@ -1,8 +1,8 @@
-Patterns draw a repeated motif over the background, such as dots, grid lines, stars or rays. This page documents every pattern, its options and how patterns stack with other layers.
+Patterns draw a repeated motif over the background, such as dots, grid lines, stars, rays or parallel lines. This page documents every pattern, its options and how patterns stack with other layers.
 
 ## Overview
 
-xeerpe ships four patterns: `dots`, `grid`, `stars` and `rays`. The first three are drawn as lightweight SVG tiles, while `rays` is a repeating conic gradient that radiates from a point. Every option is optional.
+xeerpe ships five patterns: `dots`, `grid`, `stars`, `rays` and `lines`. The first three are drawn as lightweight SVG tiles, while `rays` is a repeating conic gradient that radiates from a point and `lines` is a repeating linear gradient. Every option is optional.
 
 ```ts
 import { Builder } from 'xeerpe'
@@ -403,6 +403,110 @@ new Builder()
 
 ---
 
+## Lines
+
+Parallel lines at any angle, from thin hatching to wide stripes. You choose the angle, the thickness and the distance between the lines. The lines fill the whole element, so `size` is ignored.
+
+To make the lines slide, add `shimmer`, `drift` or `liquid` with `target: 'patterns'`. `shimmer` and `liquid` move sideways, so their movement is not visible on horizontal lines: use `drift` there. Lines with lengths in `%` do not slide.
+
+### Options
+
+<Prop name="angle" type="string" defaultValue="'45deg'">
+
+    The direction of the lines, as a CSS angle such as `'30deg'` or `'0.25turn'`. Lines are horizontal at `'0deg'` and turn clockwise, so `'90deg'` gives vertical lines. An invalid angle falls back to `'45deg'`.
+
+</Prop>
+
+<Prop name="strokeWidth" type="string" defaultValue="'1px'">
+
+    The thickness of each line. Keep it smaller than `spacing`, otherwise there is no gap left between the lines.
+
+</Prop>
+
+<Prop name="spacing" type="string" defaultValue="'12px'">
+
+    The distance from the start of one line to the start of the next, thickness included. With a `strokeWidth` of `'4px'` and a `spacing` of `'12px'`, the empty gap is 8px.
+
+</Prop>
+
+<Prop name="opacity" type="number" defaultValue="0.15">
+
+    Opacity of the lines, from `0` to `1`. The gaps use `background`, which is transparent by default.
+
+</Prop>
+
+### Examples
+
+#### Diagonal lines
+
+With the defaults, `lines()` draws thin lines at 45 degrees. Here only the color and the opacity change.
+
+<XeerpeDemo example="lines-basic" />
+
+```ts
+new Builder()
+  .linearGradient({
+    from: '#0f172a',
+    to: '#1e3a8a',
+  })
+  .lines({
+    color: '#bfdbfe',
+    opacity: 0.25,
+  })
+  .toStyle()
+```
+
+#### Wide stripes
+
+Set `strokeWidth` to half of `spacing` to get stripes as wide as the gaps between them.
+
+<XeerpeDemo example="lines-stripes" />
+
+```ts
+new Builder()
+  .linearGradient({
+    from: '#f97316',
+    to: '#db2777',
+  })
+  .lines({
+    color: '#ffffff',
+    angle: '120deg',
+    strokeWidth: '14px',
+    spacing: '28px',
+    opacity: 0.15,
+  })
+  .toStyle()
+```
+
+#### Crosshatch
+
+Stack two layers with opposite angles to cross the lines.
+
+<XeerpeDemo example="lines-crosshatch" />
+
+```ts
+new Builder()
+  .linearGradient({
+    from: '#134e4a',
+    to: '#042f2e',
+  })
+  .lines({
+    color: '#5eead4',
+    angle: '30deg',
+    spacing: '16px',
+    opacity: 0.25,
+  })
+  .lines({
+    color: '#5eead4',
+    angle: '-30deg',
+    spacing: '16px',
+    opacity: 0.25,
+  })
+  .toStyle()
+```
+
+---
+
 ## Combining patterns
 
 A single chain can contain several patterns. Add the one that should be on top first. A large, faint grid mixed with small dots adds depth without competing for attention.
@@ -441,7 +545,7 @@ new Builder()
 ## Types reference
 
 ```ts
-type PatternType = 'dots' | 'grid' | 'stars' | 'rays'
+type PatternType = 'dots' | 'grid' | 'stars' | 'rays' | 'lines'
 
 interface PatterBaseOptions {
   color?: string
@@ -474,9 +578,15 @@ interface RaysOptions extends PatterBaseOptions {
   angle?: string
 }
 
+interface LinesOptions extends PatterBaseOptions {
+  angle?: string
+  spacing?: string
+}
+
 type PatternOptions =
   | DotsOptions
   | GridOptions
   | StarsOptions
   | RaysOptions
+  | LinesOptions
 ```

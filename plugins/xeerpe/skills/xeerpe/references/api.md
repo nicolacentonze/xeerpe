@@ -10,7 +10,7 @@ Every method returns the builder, so calls chain. Shortcut methods take optional
 | --- | --- |
 | `linearGradient / radialGradient / conicGradient / meshGradient` | LinearGradientOptions / RadialGradientOptions / ConicGradientOptions / MeshGradientOptions (required) |
 | `gradient(type, options)` | GradientOptions |
-| `dots / grid / stars / rays` | DotsOptions / GridOptions / StarsOptions / RaysOptions (optional) |
+| `dots / grid / stars / rays / lines` | DotsOptions / GridOptions / StarsOptions / RaysOptions / LinesOptions (optional) |
 | `noise / vignette / grain / glow` | NoiseOptions / VignetteOptions / GrainOptions / GlowOptions (optional) |
 | `blur` | BlurOptions (optional) |
 | `pulse / rotate / breathe / aurora / shimmer / liquid / plasma / float / drift` | AnimationOptions (optional) |
@@ -76,7 +76,7 @@ export interface MeshGradientOptions extends GradientBase {
 ### pattern.ts
 
 ```ts
-export type PatternType = 'dots' | 'grid' | 'stars' | 'rays'
+export type PatternType = 'dots' | 'grid' | 'stars' | 'rays' | 'lines'
 
 export interface PatterBaseOptions {
     color?: string
@@ -109,7 +109,12 @@ export interface RaysOptions extends PatterBaseOptions {
     angle?: string
 }
 
-export type PatternOptions = DotsOptions | GridOptions | StarsOptions | RaysOptions
+export interface LinesOptions extends PatterBaseOptions {
+    angle?: string
+    spacing?: string
+}
+
+export type PatternOptions = DotsOptions | GridOptions | StarsOptions | RaysOptions | LinesOptions
 ```
 
 ### effects.ts

@@ -189,6 +189,20 @@ export const playgroundMethods: Method[] = [
         ],
     },
     {
+        name: 'lines',
+        label: 'Lines',
+        group: 'pattern',
+        fields: [
+            { key: 'color', label: 'Color', kind: 'color', initial: '#ffffff', fallback: '#000000' },
+            { key: 'background', label: 'Background', kind: 'color', fallback: 'transparent' },
+            { key: 'angle', label: 'Angle', kind: 'text', fallback: '45deg' },
+            { key: 'strokeWidth', label: 'Line width', kind: 'text', fallback: '1px' },
+            { key: 'spacing', label: 'Spacing', kind: 'text', fallback: '12px' },
+            opacity,
+            backgroundSize,
+        ],
+    },
+    {
         name: 'noise',
         label: 'Noise',
         group: 'effect',

@@ -103,7 +103,7 @@ const textStyle = new Builder().linearGradient({ from: '#5EB847', to: '#BFD43F',
 ## Features
 
 - **Gradients**: linear, radial, conic, mesh
-- **Patterns**: dots, grid, stars, rays
+- **Patterns**: dots, grid, stars, rays, lines
 - **Effects**: noise, vignette, grain, glow
 - **Filters**: blur, backdrop filters
 - **Animations**: pulse, rotate, breathe, aurora, liquid, plasma, float, drift, shimmer
