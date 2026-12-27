@@ -8,7 +8,7 @@ Category hints: `pastel`, `sky`, `neutral` are mostly light backgrounds (pair wi
 
 ## metals (20)
 
-`gold`, `antique-gold`, `rose-gold`, `white-gold`, `champagne`, `gold-leaf`, `black-gold`, `silver`, `platinum`, `chrome`, `steel`, `titanium`, `gunmetal`, `bronze`, `copper`, `brass`, `mercury`, `holographic`, `iridescent`, `oil-slick`
+`gold`, `antique-gold`, `rose-gold`, `white-gold`, `pale-gold`, `gold-leaf`, `black-gold`, `silver`, `platinum`, `chrome`, `steel`, `titanium`, `gunmetal`, `bronze`, `copper`, `brass`, `mercury`, `holographic`, `iridescent`, `oil-slick`
 
 ## gems (16)
 
@@ -44,7 +44,7 @@ Category hints: `pastel`, `sky`, `neutral` are mostly light backgrounds (pair wi
 
 ## luxury (21)
 
-`velvet`, `emerald-velvet`, `silk`, `satin`, `champagne-silk`, `leather`, `cashmere`, `royal`, `imperial`, `bordeaux`, `noir`, `tuxedo`, `art-deco`, `boudoir`, `spotlight`, `spotlight-slats`, `spotlight-ripples`, `gold-thread`, `gold-silk`, `silk-lines`, `stage-curtain`
+`velvet`, `emerald-velvet`, `silk`, `satin`, `pale-gold-silk`, `leather`, `cashmere`, `royal`, `imperial`, `bordeaux`, `noir`, `tuxedo`, `art-deco`, `boudoir`, `spotlight`, `spotlight-slats`, `spotlight-ripples`, `gold-thread`, `gold-silk`, `silk-lines`, `stage-curtain`
 
 ## textures (27)
 
@@ -56,8 +56,8 @@ Category hints: `pastel`, `sky`, `neutral` are mostly light backgrounds (pair wi
 
 ## motion (18)
 
-`lava-lamp`, `aurora-dream`, `aurora-australis`, `bioluminescence`, `breathing-nebula`, `ocean-drift`, `rainbow-drift`, `sunset-drift`, `molten-gold`, `liquid-silver`, `skeleton`, `ember`, `laser-rain`, `neon-current`, `ocean-lines`, `blush-waves`, `gentle-sea`, `pastel-tide`
+`lava-glow`, `aurora-dream`, `aurora-australis`, `bioluminescence`, `breathing-nebula`, `ocean-drift`, `rainbow-drift`, `sunset-drift`, `molten-gold`, `liquid-silver`, `skeleton`, `ember`, `laser-rain`, `neon-current`, `ocean-lines`, `blush-waves`, `gentle-sea`, `pastel-tide`
 
 ## Palette (`colors`)
 
-`import { colors } from 'xeerpe'` gives named hex values: `inkwell`, `obsidian`, `void`, `midnightOil`, `pitch`, `carbon`, `graphite`, `flint`, `stone`, `pewter`, `ash`, `smoke`, `bone`, `chalk`, `salt`, `parchment`, `linen`, `cream`, `absinthe`, `forestFloor`, `malachite`, `verdigris`, `celadon`, `fern`, `chartreuse`, `mantis`, `viridian`, `spruce`, `prussian`, `lapis`, `cobalt`, `cerulean`, `denim`, `glacier`, `powder`, `steel`, `maya`, `delft`, `indigoInk`, `wisteria`, `aubergine`, `amethyst`, `mauve`, `byzantium`, `mulberry`, `plum`, `heliotrope`, `iris`, `cinnabar`, `amaranth`, `carmine`, `rouge`, `garnet`, `crimson`, `venetian`, `blush`, `tomato`, `poppy`, `amber`, `saffron`, `ochre`, `goldenrod`, `harvest`, `copper`, `terra`, `sienna`, `umber`, `rust`, `coral`, `peach`, `apricot`, `cantaloupe`, `melon`, `spearmint`, `sage`, `taupe`, `khaki`, `dusk`, `slate`, `cadet`, `eucalyptus`, `clay`, `mushroom`, `tealDeep`, `aquamarine`, `seafoam`, `jade`, `turquoise`, `niagara`, `tiffany`, `pine`, `mint`, `patina`, `sakura`, `orchid`, `fandango`, `cerise`, `magenta`, `teal`, `sapphire`
+`import { colors } from 'xeerpe'` gives named hex values: `inkwell`, `obsidian`, `void`, `midnightOil`, `pitch`, `carbon`, `graphite`, `flint`, `stone`, `pewter`, `ash`, `smoke`, `bone`, `chalk`, `salt`, `parchment`, `linen`, `cream`, `absinthe`, `forestFloor`, `malachite`, `verdigris`, `celadon`, `fern`, `chartreuse`, `mantis`, `viridian`, `spruce`, `prussian`, `lapis`, `cobalt`, `cerulean`, `denim`, `glacier`, `powder`, `steel`, `maya`, `delft`, `indigoInk`, `wisteria`, `aubergine`, `amethyst`, `mauve`, `byzantium`, `mulberry`, `plum`, `heliotrope`, `iris`, `cinnabar`, `amaranth`, `carmine`, `rouge`, `garnet`, `crimson`, `venetian`, `blush`, `tomato`, `poppy`, `amber`, `saffron`, `ochre`, `goldenrod`, `harvest`, `copper`, `terra`, `sienna`, `umber`, `rust`, `coral`, `peach`, `apricot`, `cantaloupe`, `melon`, `spearmint`, `sage`, `taupe`, `khaki`, `dusk`, `slate`, `cadet`, `eucalyptus`, `clay`, `mushroom`, `tealDeep`, `aquamarine`, `seafoam`, `jade`, `turquoise`, `niagara`, `pine`, `mint`, `patina`, `sakura`, `orchid`, `fandango`, `cerise`, `magenta`, `teal`, `sapphire`

@@ -60,4 +60,4 @@ const style = new Builder()
 - [references/animations.md](references/animations.md): the nine animations, defaults, targets.
 - [references/recipes.md](references/recipes.md): complete examples to adapt.
 
-Full docs: https://xeerpe.io (LLM index at https://xeerpe.io/llms.txt).
+Documentation for people: https://xeerpe.io

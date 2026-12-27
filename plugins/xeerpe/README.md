@@ -38,6 +38,16 @@ const style = new Builder()
 
 The code Claude writes imports the `xeerpe` package from npm, so your project needs it installed. The package has no dependencies.
 
+## Troubleshooting
+
+- **The background shows but does not move.** Animations need their stylesheet: add `import 'xeerpe/animations.css'` once in your app entry.
+- **An angle or position seems ignored.** Numbers need a unit, such as `'135deg'` or `'75% 25%'`. Without a valid one, xeerpe uses its default.
+- **A color comes out transparent.** The browser console shows `Invalid color` when a color is not in a format xeerpe accepts.
+- **`Preset "..." not found`.** The preset name does not exist. Names are lowercase with hyphens; ask Claude to pick one from the skill's list.
+- **Claude writes plain CSS instead.** Mention xeerpe in your request, or call the skill by name.
+
+If something still does not work, [open an issue](https://github.com/nicolacentonze/xeerpe/issues) with the code you used.
+
 ## Privacy
 
 The plugin contains only text instructions and an icon. It has no hooks, scripts or MCP servers, and it does not collect or send any data. See the [privacy page](https://www.xeerpe.io/privacy).
