@@ -7,6 +7,8 @@
   },
   "homepage": "https://xeerpe.io",
   "repository": "https://github.com/nicolacentonze/xeerpe",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://www.xeerpe.io/guide/installation",
   "supportUrl": "https://github.com/nicolacentonze/xeerpe/issues",
   "privacyPolicyUrl": "https://www.xeerpe.io/privacy",
   "license": "MIT",
