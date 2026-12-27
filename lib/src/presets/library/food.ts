@@ -14,11 +14,14 @@ export const foodPresets: Record<string, PresetConfig> = {
                 ],
             })
             .meshGradient({
-                background: '#2a140c',
+                background: '#2c1309',
                 layers: [
-                    { position: '22% 18%', from: '#8a5233aa', to: 'transparent', colorToPosition: '40%' },
-                    { position: '30% 28%', from: '#5b2e1ccc', to: 'transparent', colorToPosition: '65%' },
-                    { position: '85% 90%', from: '#1a0b06', to: 'transparent', colorToPosition: '55%' },
+                    { position: '22% 18%', from: '#904f297e', to: 'transparent', colorToPosition: '28.8%' },
+                    { position: '22% 18%', from: '#904f2957', to: 'transparent', colorToPosition: '49.6%' },
+                    { position: '30% 28%', from: '#5f2b15a1', to: 'transparent', colorToPosition: '46.8%' },
+                    { position: '30% 28%', from: '#5f2b1575', to: 'transparent', colorToPosition: '80.6%' },
+                    { position: '85% 90%', from: '#1b0a05ec', to: 'transparent', colorToPosition: '39.6%' },
+                    { position: '85% 90%', from: '#1b0a05cb', to: 'transparent', colorToPosition: '68.2%' },
                 ],
             })
             .grain({ intensity: 1.2 })
@@ -36,10 +39,12 @@ export const foodPresets: Record<string, PresetConfig> = {
                 ],
             })
             .meshGradient({
-                background: '#120805',
+                background: '#130804',
                 layers: [
-                    { position: '24% 20%', from: '#5a3020aa', to: 'transparent', colorToPosition: '40%' },
-                    { position: '30% 30%', from: '#3a1c12cc', to: 'transparent', colorToPosition: '65%' },
+                    { position: '24% 20%', from: '#5e2d1a7e', to: 'transparent', colorToPosition: '28.8%' },
+                    { position: '24% 20%', from: '#5e2d1a57', to: 'transparent', colorToPosition: '49.6%' },
+                    { position: '30% 30%', from: '#3d1a0ea1', to: 'transparent', colorToPosition: '46.8%' },
+                    { position: '30% 30%', from: '#3d1a0e75', to: 'transparent', colorToPosition: '80.6%' },
                 ],
             })
             .grain({ intensity: 1.2 })
@@ -58,11 +63,14 @@ export const foodPresets: Record<string, PresetConfig> = {
                 ],
             })
             .meshGradient({
-                background: '#6b3f26',
+                background: '#6f3c1e',
                 layers: [
-                    { position: '22% 18%', from: '#c28a5faa', to: 'transparent', colorToPosition: '40%' },
-                    { position: '30% 30%', from: '#9a6240cc', to: 'transparent', colorToPosition: '65%' },
-                    { position: '88% 92%', from: '#3f2214', to: 'transparent', colorToPosition: '55%' },
+                    { position: '22% 18%', from: '#c887547e', to: 'transparent', colorToPosition: '28.8%' },
+                    { position: '22% 18%', from: '#c8875457', to: 'transparent', colorToPosition: '49.6%' },
+                    { position: '30% 30%', from: '#a05f36a1', to: 'transparent', colorToPosition: '46.8%' },
+                    { position: '30% 30%', from: '#a05f3675', to: 'transparent', colorToPosition: '80.6%' },
+                    { position: '88% 92%', from: '#42200fec', to: 'transparent', colorToPosition: '39.6%' },
+                    { position: '88% 92%', from: '#42200fcb', to: 'transparent', colorToPosition: '68.2%' },
                 ],
             })
             .grain({ intensity: 1 })
@@ -79,11 +87,14 @@ export const foodPresets: Record<string, PresetConfig> = {
                 ],
             })
             .meshGradient({
-                background: '#f1e4cd',
+                background: '#f3e4c9',
                 layers: [
-                    { position: '25% 22%', from: '#fffaf0', to: 'transparent', colorToPosition: '50%' },
-                    { position: '85% 85%', from: '#e3cba5aa', to: 'transparent', colorToPosition: '55%' },
-                    { position: '70% 30%', from: '#f8ecd6', to: 'transparent', colorToPosition: '40%' },
+                    { position: '25% 22%', from: '#fffaeeec', to: 'transparent', colorToPosition: '36%' },
+                    { position: '25% 22%', from: '#fffaeecb', to: 'transparent', colorToPosition: '62%' },
+                    { position: '85% 85%', from: '#e6ca9e7e', to: 'transparent', colorToPosition: '39.6%' },
+                    { position: '85% 85%', from: '#e6ca9e57', to: 'transparent', colorToPosition: '68.2%' },
+                    { position: '70% 30%', from: '#faecd2ec', to: 'transparent', colorToPosition: '28.8%' },
+                    { position: '70% 30%', from: '#faecd2cb', to: 'transparent', colorToPosition: '49.6%' },
                 ],
             })
             .grain({ intensity: 0.6 })
@@ -93,8 +104,10 @@ export const foodPresets: Record<string, PresetConfig> = {
             .meshGradient({
                 background: 'transparent',
                 layers: [
-                    { position: '18% 18%', from: '#effff8cc', to: 'transparent', colorToPosition: '40%' },
-                    { position: '82% 80%', from: '#6b4430aa', to: 'transparent', colorToPosition: '40%' },
+                    { position: '18% 18%', from: '#edfff8a1', to: 'transparent', colorToPosition: '28.8%' },
+                    { position: '18% 18%', from: '#edfff875', to: 'transparent', colorToPosition: '49.6%' },
+                    { position: '82% 80%', from: '#6f422a7e', to: 'transparent', colorToPosition: '28.8%' },
+                    { position: '82% 80%', from: '#6f422a57', to: 'transparent', colorToPosition: '49.6%' },
                 ],
             })
             .linearGradient({
@@ -120,11 +133,14 @@ export const foodPresets: Record<string, PresetConfig> = {
                 ],
             })
             .meshGradient({
-                background: '#a8621f',
+                background: '#af5d00',
                 layers: [
-                    { position: '22% 20%', from: '#f6c27acc', to: 'transparent', colorToPosition: '42%' },
-                    { position: '35% 35%', from: '#e0a04fcc', to: 'transparent', colorToPosition: '62%' },
-                    { position: '90% 92%', from: '#6e3a0c', to: 'transparent', colorToPosition: '55%' },
+                    { position: '22% 20%', from: '#fcc069a1', to: 'transparent', colorToPosition: '30.2%' },
+                    { position: '22% 20%', from: '#fcc06975', to: 'transparent', colorToPosition: '52.1%' },
+                    { position: '35% 35%', from: '#e79d36a1', to: 'transparent', colorToPosition: '44.6%' },
+                    { position: '35% 35%', from: '#e79d3675', to: 'transparent', colorToPosition: '76.9%' },
+                    { position: '90% 92%', from: '#733600ec', to: 'transparent', colorToPosition: '39.6%' },
+                    { position: '90% 92%', from: '#733600cb', to: 'transparent', colorToPosition: '68.2%' },
                 ],
             })
     },
@@ -140,22 +156,28 @@ export const foodPresets: Record<string, PresetConfig> = {
                 ],
             })
             .meshGradient({
-                background: '#c27306',
+                background: '#ca6e00',
                 layers: [
-                    { position: '24% 22%', from: '#ffe39acc', to: 'transparent', colorToPosition: '40%' },
-                    { position: '35% 35%', from: '#ffb51fcc', to: 'transparent', colorToPosition: '62%' },
-                    { position: '92% 92%', from: '#8a4b04', to: 'transparent', colorToPosition: '55%' },
+                    { position: '24% 22%', from: '#ffe28ca1', to: 'transparent', colorToPosition: '28.8%' },
+                    { position: '24% 22%', from: '#ffe28c75', to: 'transparent', colorToPosition: '49.6%' },
+                    { position: '35% 35%', from: '#ffb100a1', to: 'transparent', colorToPosition: '44.6%' },
+                    { position: '35% 35%', from: '#ffb10075', to: 'transparent', colorToPosition: '76.9%' },
+                    { position: '92% 92%', from: '#904700ec', to: 'transparent', colorToPosition: '39.6%' },
+                    { position: '92% 92%', from: '#904700cb', to: 'transparent', colorToPosition: '68.2%' },
                 ],
             })
     },
     espresso: (builder) => {
         builder
             .meshGradient({
-                background: '#130a06',
+                background: '#140a05',
                 layers: [
-                    { position: '28% 22%', from: '#c98d55aa', to: 'transparent', colorToPosition: '40%' },
-                    { position: '35% 30%', from: '#7a4524cc', to: 'transparent', colorToPosition: '65%' },
-                    { position: '85% 90%', from: '#2a160c', to: 'transparent', colorToPosition: '55%' },
+                    { position: '28% 22%', from: '#d08a467e', to: 'transparent', colorToPosition: '28.8%' },
+                    { position: '28% 22%', from: '#d08a4657', to: 'transparent', colorToPosition: '49.6%' },
+                    { position: '35% 30%', from: '#7f4218a1', to: 'transparent', colorToPosition: '46.8%' },
+                    { position: '35% 30%', from: '#7f421875', to: 'transparent', colorToPosition: '80.6%' },
+                    { position: '85% 90%', from: '#2c1509ec', to: 'transparent', colorToPosition: '39.6%' },
+                    { position: '85% 90%', from: '#2c1509cb', to: 'transparent', colorToPosition: '68.2%' },
                 ],
             })
             .grain({ intensity: 1.1 })
@@ -164,11 +186,14 @@ export const foodPresets: Record<string, PresetConfig> = {
     cappuccino: (builder) => {
         builder
             .meshGradient({
-                background: '#b58a63',
+                background: '#ba885a',
                 layers: [
-                    { position: '22% 22%', from: '#fbf2e6ee', to: 'transparent', colorToPosition: '50%' },
-                    { position: '60% 40%', from: '#e8d2b6cc', to: 'transparent', colorToPosition: '50%' },
-                    { position: '95% 95%', from: '#7a4e2ecc', to: 'transparent', colorToPosition: '55%' },
+                    { position: '22% 22%', from: '#fcf2e4cf', to: 'transparent', colorToPosition: '36%' },
+                    { position: '22% 22%', from: '#fcf2e4a4', to: 'transparent', colorToPosition: '62%' },
+                    { position: '60% 40%', from: '#ebd1b1a1', to: 'transparent', colorToPosition: '36%' },
+                    { position: '60% 40%', from: '#ebd1b175', to: 'transparent', colorToPosition: '62%' },
+                    { position: '95% 95%', from: '#7f4c25a1', to: 'transparent', colorToPosition: '39.6%' },
+                    { position: '95% 95%', from: '#7f4c2575', to: 'transparent', colorToPosition: '68.2%' },
                 ],
             })
             .grain({ intensity: 0.9 })
@@ -176,11 +201,14 @@ export const foodPresets: Record<string, PresetConfig> = {
     matcha: (builder) => {
         builder
             .meshGradient({
-                background: '#7fa35a',
+                background: '#7ba54e',
                 layers: [
-                    { position: '25% 22%', from: '#e8f2c8cc', to: 'transparent', colorToPosition: '45%' },
-                    { position: '40% 40%', from: '#b9d884cc', to: 'transparent', colorToPosition: '60%' },
-                    { position: '90% 90%', from: '#4f7a3a', to: 'transparent', colorToPosition: '55%' },
+                    { position: '25% 22%', from: '#e7f3c2a1', to: 'transparent', colorToPosition: '32.4%' },
+                    { position: '25% 22%', from: '#e7f3c275', to: 'transparent', colorToPosition: '55.8%' },
+                    { position: '40% 40%', from: '#b6da76a1', to: 'transparent', colorToPosition: '43.2%' },
+                    { position: '40% 40%', from: '#b6da7675', to: 'transparent', colorToPosition: '74.4%' },
+                    { position: '90% 90%', from: '#497c2fec', to: 'transparent', colorToPosition: '39.6%' },
+                    { position: '90% 90%', from: '#497c2fcb', to: 'transparent', colorToPosition: '68.2%' },
                 ],
             })
             .noise({ octaves: 3, opacity: 0.12, scale: 0.8 })
@@ -188,11 +216,14 @@ export const foodPresets: Record<string, PresetConfig> = {
     vanilla: (builder) => {
         builder
             .meshGradient({
-                background: '#f8eccd',
+                background: '#faecc8',
                 layers: [
-                    { position: '30% 28%', from: '#fffaf0', to: 'transparent', colorToPosition: '50%' },
-                    { position: '85% 82%', from: '#efd9a6aa', to: 'transparent', colorToPosition: '55%' },
-                    { position: '75% 25%', from: '#fdf3dd', to: 'transparent', colorToPosition: '40%' },
+                    { position: '30% 28%', from: '#fffaeeec', to: 'transparent', colorToPosition: '36%' },
+                    { position: '30% 28%', from: '#fffaeecb', to: 'transparent', colorToPosition: '62%' },
+                    { position: '85% 82%', from: '#f2d89d7e', to: 'transparent', colorToPosition: '39.6%' },
+                    { position: '85% 82%', from: '#f2d89d57', to: 'transparent', colorToPosition: '68.2%' },
+                    { position: '75% 25%', from: '#fef3d9ec', to: 'transparent', colorToPosition: '28.8%' },
+                    { position: '75% 25%', from: '#fef3d9cb', to: 'transparent', colorToPosition: '49.6%' },
                 ],
             })
             .grain({ intensity: 0.7 })
@@ -216,22 +247,28 @@ export const foodPresets: Record<string, PresetConfig> = {
     },
     'strawberry-milk': (builder) => {
         builder.meshGradient({
-            background: '#ffd6df',
+            background: '#ffd4de',
             layers: [
-                { position: '25% 25%', from: '#fff2f5dd', to: 'transparent', colorToPosition: '50%' },
-                { position: '85% 80%', from: '#ff9fb5cc', to: 'transparent', colorToPosition: '55%' },
-                { position: '70% 20%', from: '#ffc2d1', to: 'transparent', colorToPosition: '40%' },
+                { position: '25% 25%', from: '#fff1f5b6', to: 'transparent', colorToPosition: '36%' },
+                { position: '25% 25%', from: '#fff1f588', to: 'transparent', colorToPosition: '62%' },
+                { position: '85% 80%', from: '#ff99b3a1', to: 'transparent', colorToPosition: '39.6%' },
+                { position: '85% 80%', from: '#ff99b375', to: 'transparent', colorToPosition: '68.2%' },
+                { position: '70% 20%', from: '#ffbfd0ec', to: 'transparent', colorToPosition: '28.8%' },
+                { position: '70% 20%', from: '#ffbfd0cb', to: 'transparent', colorToPosition: '49.6%' },
             ],
         })
     },
     raspberry: (builder) => {
         builder
             .meshGradient({
-                background: '#6e0b34',
+                background: '#750033',
                 layers: [
-                    { position: '22% 20%', from: '#ff7aa8aa', to: 'transparent', colorToPosition: '42%' },
-                    { position: '35% 35%', from: '#d6336ccc', to: 'transparent', colorToPosition: '62%' },
-                    { position: '90% 92%', from: '#3a041a', to: 'transparent', colorToPosition: '55%' },
+                    { position: '22% 20%', from: '#ff6ea77e', to: 'transparent', colorToPosition: '30.2%' },
+                    { position: '22% 20%', from: '#ff6ea757', to: 'transparent', colorToPosition: '52.1%' },
+                    { position: '35% 35%', from: '#e20a69a1', to: 'transparent', colorToPosition: '44.6%' },
+                    { position: '35% 35%', from: '#e20a6975', to: 'transparent', colorToPosition: '76.9%' },
+                    { position: '90% 92%', from: '#3e001aec', to: 'transparent', colorToPosition: '39.6%' },
+                    { position: '90% 92%', from: '#3e001acb', to: 'transparent', colorToPosition: '68.2%' },
                 ],
             })
             .grain({ intensity: 0.8 })
@@ -239,12 +276,16 @@ export const foodPresets: Record<string, PresetConfig> = {
     blueberry: (builder) => {
         builder
             .meshGradient({
-                background: '#181b48',
+                background: '#17194e',
                 layers: [
-                    { position: '22% 20%', from: '#8a7fe0aa', to: 'transparent', colorToPosition: '42%' },
-                    { position: '35% 35%', from: '#4a52b8cc', to: 'transparent', colorToPosition: '62%' },
-                    { position: '85% 25%', from: '#3d6fd188', to: 'transparent', colorToPosition: '45%' },
-                    { position: '90% 95%', from: '#0b0c26', to: 'transparent', colorToPosition: '55%' },
+                    { position: '22% 20%', from: '#8a7bec7e', to: 'transparent', colorToPosition: '30.2%' },
+                    { position: '22% 20%', from: '#8a7bec57', to: 'transparent', colorToPosition: '52.1%' },
+                    { position: '35% 35%', from: '#484dc6a1', to: 'transparent', colorToPosition: '44.6%' },
+                    { position: '35% 35%', from: '#484dc675', to: 'transparent', colorToPosition: '76.9%' },
+                    { position: '85% 25%', from: '#326cdf60', to: 'transparent', colorToPosition: '32.4%' },
+                    { position: '85% 25%', from: '#326cdf40', to: 'transparent', colorToPosition: '55.8%' },
+                    { position: '90% 95%', from: '#0b0b29ec', to: 'transparent', colorToPosition: '39.6%' },
+                    { position: '90% 95%', from: '#0b0b29cb', to: 'transparent', colorToPosition: '68.2%' },
                 ],
             })
             .grain({ intensity: 0.8 })
@@ -252,11 +293,14 @@ export const foodPresets: Record<string, PresetConfig> = {
     blackberry: (builder) => {
         builder
             .meshGradient({
-                background: '#17081f',
+                background: '#180621',
                 layers: [
-                    { position: '25% 22%', from: '#9d3c8a88', to: 'transparent', colorToPosition: '45%' },
-                    { position: '35% 35%', from: '#5b1e6ecc', to: 'transparent', colorToPosition: '62%' },
-                    { position: '82% 30%', from: '#3a1a6e99', to: 'transparent', colorToPosition: '45%' },
+                    { position: '25% 22%', from: '#a4308f60', to: 'transparent', colorToPosition: '32.4%' },
+                    { position: '25% 22%', from: '#a4308f40', to: 'transparent', colorToPosition: '55.8%' },
+                    { position: '35% 35%', from: '#5f1275a1', to: 'transparent', colorToPosition: '44.6%' },
+                    { position: '35% 35%', from: '#5f127575', to: 'transparent', colorToPosition: '76.9%' },
+                    { position: '82% 30%', from: '#3c0f776f', to: 'transparent', colorToPosition: '32.4%' },
+                    { position: '82% 30%', from: '#3c0f774b', to: 'transparent', colorToPosition: '55.8%' },
                 ],
             })
             .grain({ intensity: 1 })
@@ -274,11 +318,14 @@ export const foodPresets: Record<string, PresetConfig> = {
                 ],
             })
             .meshGradient({
-                background: '#4a000e',
+                background: '#4f0009',
                 layers: [
-                    { position: '24% 20%', from: '#ff6b81aa', to: 'transparent', colorToPosition: '38%' },
-                    { position: '35% 35%', from: '#c1121fcc', to: 'transparent', colorToPosition: '62%' },
-                    { position: '90% 92%', from: '#240006', to: 'transparent', colorToPosition: '55%' },
+                    { position: '24% 20%', from: '#ff5c7b7e', to: 'transparent', colorToPosition: '27.4%' },
+                    { position: '24% 20%', from: '#ff5c7b57', to: 'transparent', colorToPosition: '47.1%' },
+                    { position: '35% 35%', from: '#cd0002a1', to: 'transparent', colorToPosition: '44.6%' },
+                    { position: '35% 35%', from: '#cd000275', to: 'transparent', colorToPosition: '76.9%' },
+                    { position: '90% 92%', from: '#270005ec', to: 'transparent', colorToPosition: '39.6%' },
+                    { position: '90% 92%', from: '#270005cb', to: 'transparent', colorToPosition: '68.2%' },
                 ],
             })
     },
@@ -294,10 +341,12 @@ export const foodPresets: Record<string, PresetConfig> = {
                 ],
             })
             .meshGradient({
-                background: '#22040d',
+                background: '#24020d',
                 layers: [
-                    { position: '28% 25%', from: '#b02a4a88', to: 'transparent', colorToPosition: '40%' },
-                    { position: '38% 38%', from: '#7a0f2bcc', to: 'transparent', colorToPosition: '62%' },
+                    { position: '28% 25%', from: '#ba0d4560', to: 'transparent', colorToPosition: '28.8%' },
+                    { position: '28% 25%', from: '#ba0d4540', to: 'transparent', colorToPosition: '49.6%' },
+                    { position: '38% 38%', from: '#810027a1', to: 'transparent', colorToPosition: '44.6%' },
+                    { position: '38% 38%', from: '#81002775', to: 'transparent', colorToPosition: '76.9%' },
                 ],
             })
             .vignette({ color: '#0a0104', intensity: 0.6, spread: 0.45 })
@@ -314,86 +363,110 @@ export const foodPresets: Record<string, PresetConfig> = {
                 ],
             })
             .meshGradient({
-                background: '#3a1d07',
+                background: '#3d1b01',
                 layers: [
-                    { position: '30% 28%', from: '#f2b65a99', to: 'transparent', colorToPosition: '35%' },
-                    { position: '38% 38%', from: '#c97a1fcc', to: 'transparent', colorToPosition: '62%' },
-                    { position: '90% 95%', from: '#1f0e03', to: 'transparent', colorToPosition: '55%' },
+                    { position: '30% 28%', from: '#f9b33f6f', to: 'transparent', colorToPosition: '25.2%' },
+                    { position: '30% 28%', from: '#f9b33f4b', to: 'transparent', colorToPosition: '43.4%' },
+                    { position: '38% 38%', from: '#d17500a1', to: 'transparent', colorToPosition: '44.6%' },
+                    { position: '38% 38%', from: '#d1750075', to: 'transparent', colorToPosition: '76.9%' },
+                    { position: '90% 95%', from: '#210d01ec', to: 'transparent', colorToPosition: '39.6%' },
+                    { position: '90% 95%', from: '#210d01cb', to: 'transparent', colorToPosition: '68.2%' },
                 ],
             })
             .grain({ intensity: 0.8 })
     },
     mango: (builder) => {
         builder.meshGradient({
-            background: '#ffa21f',
+            background: '#ff9c00',
             layers: [
-                { position: '20% 20%', from: '#ffe066dd', to: 'transparent', colorToPosition: '55%' },
-                { position: '88% 85%', from: '#ff6a1acc', to: 'transparent', colorToPosition: '55%' },
-                { position: '95% 20%', from: '#ff4d3d88', to: 'transparent', colorToPosition: '40%' },
+                { position: '20% 20%', from: '#ffdf45b6', to: 'transparent', colorToPosition: '39.6%' },
+                { position: '20% 20%', from: '#ffdf4588', to: 'transparent', colorToPosition: '68.2%' },
+                { position: '88% 85%', from: '#ff5b00a1', to: 'transparent', colorToPosition: '39.6%' },
+                { position: '88% 85%', from: '#ff5b0075', to: 'transparent', colorToPosition: '68.2%' },
+                { position: '95% 20%', from: '#ff312560', to: 'transparent', colorToPosition: '28.8%' },
+                { position: '95% 20%', from: '#ff312540', to: 'transparent', colorToPosition: '49.6%' },
             ],
         })
     },
     peach: (builder) => {
         builder
             .meshGradient({
-                background: '#ffc3a1',
+                background: '#ffc099',
                 layers: [
-                    { position: '22% 22%', from: '#ffe8d9dd', to: 'transparent', colorToPosition: '55%' },
-                    { position: '88% 85%', from: '#ff8f70cc', to: 'transparent', colorToPosition: '55%' },
-                    { position: '80% 15%', from: '#ffd9a8cc', to: 'transparent', colorToPosition: '40%' },
+                    { position: '22% 22%', from: '#ffe7d6b6', to: 'transparent', colorToPosition: '39.6%' },
+                    { position: '22% 22%', from: '#ffe7d688', to: 'transparent', colorToPosition: '68.2%' },
+                    { position: '88% 85%', from: '#ff8763a1', to: 'transparent', colorToPosition: '39.6%' },
+                    { position: '88% 85%', from: '#ff876375', to: 'transparent', colorToPosition: '68.2%' },
+                    { position: '80% 15%', from: '#ffd89ea1', to: 'transparent', colorToPosition: '28.8%' },
+                    { position: '80% 15%', from: '#ffd89e75', to: 'transparent', colorToPosition: '49.6%' },
                 ],
             })
             .grain({ intensity: 0.5 })
     },
     tangerine: (builder) => {
         builder.meshGradient({
-            background: '#ff7e1a',
+            background: '#ff7300',
             layers: [
-                { position: '22% 20%', from: '#ffc56bcc', to: 'transparent', colorToPosition: '55%' },
-                { position: '90% 88%', from: '#ff4e12cc', to: 'transparent', colorToPosition: '55%' },
-                { position: '60% 40%', from: '#ffe0a3aa', to: 'transparent', colorToPosition: '35%' },
+                { position: '22% 20%', from: '#ffc254a1', to: 'transparent', colorToPosition: '39.6%' },
+                { position: '22% 20%', from: '#ffc25475', to: 'transparent', colorToPosition: '68.2%' },
+                { position: '90% 88%', from: '#ff3300a1', to: 'transparent', colorToPosition: '39.6%' },
+                { position: '90% 88%', from: '#ff330075', to: 'transparent', colorToPosition: '68.2%' },
+                { position: '60% 40%', from: '#ffdf977e', to: 'transparent', colorToPosition: '25.2%' },
+                { position: '60% 40%', from: '#ffdf9757', to: 'transparent', colorToPosition: '43.4%' },
             ],
         })
     },
     lemonade: (builder) => {
         builder.meshGradient({
-            background: '#fff2a8',
+            background: '#fff29b',
             layers: [
-                { position: '25% 25%', from: '#fffbe0', to: 'transparent', colorToPosition: '50%' },
-                { position: '85% 80%', from: '#ffd84dcc', to: 'transparent', colorToPosition: '55%' },
-                { position: '85% 15%', from: '#d9f99daa', to: 'transparent', colorToPosition: '45%' },
+                { position: '25% 25%', from: '#fffbdcec', to: 'transparent', colorToPosition: '36%' },
+                { position: '25% 25%', from: '#fffbdccb', to: 'transparent', colorToPosition: '62%' },
+                { position: '85% 80%', from: '#ffd705a1', to: 'transparent', colorToPosition: '39.6%' },
+                { position: '85% 80%', from: '#ffd70575', to: 'transparent', colorToPosition: '68.2%' },
+                { position: '85% 15%', from: '#d6fb8e7e', to: 'transparent', colorToPosition: '32.4%' },
+                { position: '85% 15%', from: '#d6fb8e57', to: 'transparent', colorToPosition: '55.8%' },
             ],
         })
     },
     watermelon: (builder) => {
         builder.meshGradient({
-            background: '#ff4f6e',
+            background: '#ff3567',
             layers: [
-                { position: '20% 20%', from: '#ffb0bfcc', to: 'transparent', colorToPosition: '50%' },
-                { position: '75% 65%', from: '#d1164dcc', to: 'transparent', colorToPosition: '50%' },
-                { position: '100% 100%', from: '#9be08fbb', to: 'transparent', colorToPosition: '30%' },
+                { position: '20% 20%', from: '#ffabbda1', to: 'transparent', colorToPosition: '36%' },
+                { position: '20% 20%', from: '#ffabbd75', to: 'transparent', colorToPosition: '62%' },
+                { position: '75% 65%', from: '#dd0046a1', to: 'transparent', colorToPosition: '36%' },
+                { position: '75% 65%', from: '#dd004675', to: 'transparent', colorToPosition: '62%' },
+                { position: '100% 100%', from: '#92e3848f', to: 'transparent', colorToPosition: '21.6%' },
+                { position: '100% 100%', from: '#92e38465', to: 'transparent', colorToPosition: '37.2%' },
             ],
         })
     },
     pistachio: (builder) => {
         builder
             .meshGradient({
-                background: '#c2d69a',
+                background: '#c0d791',
                 layers: [
-                    { position: '25% 25%', from: '#eef5d6cc', to: 'transparent', colorToPosition: '50%' },
-                    { position: '85% 85%', from: '#8fb069cc', to: 'transparent', colorToPosition: '55%' },
-                    { position: '80% 20%', from: '#dcc89caa', to: 'transparent', colorToPosition: '40%' },
+                    { position: '25% 25%', from: '#eef6d2a1', to: 'transparent', colorToPosition: '36%' },
+                    { position: '25% 25%', from: '#eef6d275', to: 'transparent', colorToPosition: '62%' },
+                    { position: '85% 85%', from: '#8cb25ea1', to: 'transparent', colorToPosition: '39.6%' },
+                    { position: '85% 85%', from: '#8cb25e75', to: 'transparent', colorToPosition: '68.2%' },
+                    { position: '80% 20%', from: '#dfc8947e', to: 'transparent', colorToPosition: '28.8%' },
+                    { position: '80% 20%', from: '#dfc89457', to: 'transparent', colorToPosition: '49.6%' },
                 ],
             })
             .grain({ intensity: 0.6 })
     },
     'cotton-candy': (builder) => {
         builder.meshGradient({
-            background: '#ffd8f0',
+            background: '#ffd6f2',
             layers: [
-                { position: '15% 25%', from: '#bde0ffdd', to: 'transparent', colorToPosition: '55%' },
-                { position: '85% 70%', from: '#ffb5e8dd', to: 'transparent', colorToPosition: '55%' },
-                { position: '55% 10%', from: '#e7d4ffcc', to: 'transparent', colorToPosition: '45%' },
+                { position: '15% 25%', from: '#b8e1ffb6', to: 'transparent', colorToPosition: '39.6%' },
+                { position: '15% 25%', from: '#b8e1ff88', to: 'transparent', colorToPosition: '68.2%' },
+                { position: '85% 70%', from: '#ffb0ecb6', to: 'transparent', colorToPosition: '39.6%' },
+                { position: '85% 70%', from: '#ffb0ec88', to: 'transparent', colorToPosition: '68.2%' },
+                { position: '55% 10%', from: '#e9d2ffa1', to: 'transparent', colorToPosition: '32.4%' },
+                { position: '55% 10%', from: '#e9d2ff75', to: 'transparent', colorToPosition: '55.8%' },
             ],
         })
     },

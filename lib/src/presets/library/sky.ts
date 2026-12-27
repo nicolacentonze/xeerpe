@@ -5,7 +5,10 @@ export const skyPresets: Record<string, PresetConfig> = {
         builder
             .meshGradient({
                 background: 'transparent',
-                layers: [{ position: '70% 100%', from: '#fff4e0aa', to: 'transparent', colorToPosition: '40%' }],
+                layers: [
+                    { position: '70% 100%', from: '#fff4dd7e', to: 'transparent', colorToPosition: '28.8%' },
+                    { position: '70% 100%', from: '#fff4dd57', to: 'transparent', colorToPosition: '49.6%' },
+                ],
             })
             .linearGradient({
                 angle: '180deg',
@@ -23,8 +26,10 @@ export const skyPresets: Record<string, PresetConfig> = {
             .meshGradient({
                 background: 'transparent',
                 layers: [
-                    { position: '80% 15%', from: '#ffffffcc', to: 'transparent', colorToPosition: '35%' },
-                    { position: '20% 90%', from: '#fff3d199', to: 'transparent', colorToPosition: '45%' },
+                    { position: '80% 15%', from: '#ffffffa1', to: 'transparent', colorToPosition: '25.2%' },
+                    { position: '80% 15%', from: '#ffffff75', to: 'transparent', colorToPosition: '43.4%' },
+                    { position: '20% 90%', from: '#fff3cb6f', to: 'transparent', colorToPosition: '32.4%' },
+                    { position: '20% 90%', from: '#fff3cb4b', to: 'transparent', colorToPosition: '55.8%' },
                 ],
             })
             .linearGradient({
@@ -39,11 +44,14 @@ export const skyPresets: Record<string, PresetConfig> = {
     'golden-hour': (builder) => {
         builder
             .meshGradient({
-                background: '#ffae4a',
+                background: '#ffaa21',
                 layers: [
-                    { position: '75% 70%', from: '#fff6d5', to: 'transparent', colorToPosition: '30%' },
-                    { position: '70% 65%', from: '#ffe29acc', to: 'transparent', colorToPosition: '55%' },
-                    { position: '10% 10%', from: '#ff7e5fcc', to: 'transparent', colorToPosition: '60%' },
+                    { position: '75% 70%', from: '#fff6d0ec', to: 'transparent', colorToPosition: '21.6%' },
+                    { position: '75% 70%', from: '#fff6d0cb', to: 'transparent', colorToPosition: '37.2%' },
+                    { position: '70% 65%', from: '#ffe18ca1', to: 'transparent', colorToPosition: '39.6%' },
+                    { position: '70% 65%', from: '#ffe18c75', to: 'transparent', colorToPosition: '68.2%' },
+                    { position: '10% 10%', from: '#ff7450a1', to: 'transparent', colorToPosition: '43.2%' },
+                    { position: '10% 10%', from: '#ff745075', to: 'transparent', colorToPosition: '74.4%' },
                 ],
             })
             .grain({ intensity: 0.6 })
@@ -63,7 +71,10 @@ export const skyPresets: Record<string, PresetConfig> = {
         builder
             .meshGradient({
                 background: 'transparent',
-                layers: [{ position: '50% 92%', from: '#fff1b8cc', to: 'transparent', colorToPosition: '28%' }],
+                layers: [
+                    { position: '50% 92%', from: '#fff1aea1', to: 'transparent', colorToPosition: '20.2%' },
+                    { position: '50% 92%', from: '#fff1ae75', to: 'transparent', colorToPosition: '34.7%' },
+                ],
             })
             .linearGradient({
                 angle: '180deg',
@@ -108,7 +119,10 @@ export const skyPresets: Record<string, PresetConfig> = {
         builder
             .meshGradient({
                 background: 'transparent',
-                layers: [{ position: '50% 110%', from: '#ffd6a855', to: 'transparent', colorToPosition: '40%' }],
+                layers: [
+                    { position: '50% 110%', from: '#ffd49f39', to: 'transparent', colorToPosition: '28.8%' },
+                    { position: '50% 110%', from: '#ffd49f24', to: 'transparent', colorToPosition: '49.6%' },
+                ],
             })
             .linearGradient({
                 angle: '180deg',
@@ -123,11 +137,14 @@ export const skyPresets: Record<string, PresetConfig> = {
     afterglow: (builder) => {
         builder
             .meshGradient({
-                background: '#3a1c4a',
+                background: '#3c184f',
                 layers: [
-                    { position: '50% 110%', from: '#ffb38acc', to: 'transparent', colorToPosition: '35%' },
-                    { position: '50% 115%', from: '#ff7a59cc', to: 'transparent', colorToPosition: '60%' },
-                    { position: '10% 20%', from: '#a33a7acc', to: 'transparent', colorToPosition: '55%' },
+                    { position: '50% 110%', from: '#ffaf7fa1', to: 'transparent', colorToPosition: '25.2%' },
+                    { position: '50% 110%', from: '#ffaf7f75', to: 'transparent', colorToPosition: '43.4%' },
+                    { position: '50% 115%', from: '#ff6f48a1', to: 'transparent', colorToPosition: '43.2%' },
+                    { position: '50% 115%', from: '#ff6f4875', to: 'transparent', colorToPosition: '74.4%' },
+                    { position: '10% 20%', from: '#ab2d7da1', to: 'transparent', colorToPosition: '39.6%' },
+                    { position: '10% 20%', from: '#ab2d7d75', to: 'transparent', colorToPosition: '68.2%' },
                 ],
             })
             .grain({ intensity: 0.8 })
@@ -135,10 +152,12 @@ export const skyPresets: Record<string, PresetConfig> = {
     midnight: (builder) => {
         builder
             .meshGradient({
-                background: '#04060e',
+                background: '#04060f',
                 layers: [
-                    { position: '75% 20%', from: '#2a2f6a66', to: 'transparent', colorToPosition: '45%' },
-                    { position: '25% 30%', from: '#141c3acc', to: 'transparent', colorToPosition: '60%' },
+                    { position: '75% 20%', from: '#292c7245', to: 'transparent', colorToPosition: '32.4%' },
+                    { position: '75% 20%', from: '#292c722d', to: 'transparent', colorToPosition: '55.8%' },
+                    { position: '25% 30%', from: '#121b3ea1', to: 'transparent', colorToPosition: '43.2%' },
+                    { position: '25% 30%', from: '#121b3e75', to: 'transparent', colorToPosition: '74.4%' },
                 ],
             })
             .grain({ intensity: 0.9 })
@@ -146,10 +165,12 @@ export const skyPresets: Record<string, PresetConfig> = {
     'starry-night': (builder) => {
         builder
             .meshGradient({
-                background: '#050816',
+                background: '#050818',
                 layers: [
-                    { position: '85% 15%', from: '#3a1f5c88', to: 'transparent', colorToPosition: '50%' },
-                    { position: '20% 80%', from: '#1b2559cc', to: 'transparent', colorToPosition: '60%' },
+                    { position: '85% 15%', from: '#3c1a6360', to: 'transparent', colorToPosition: '36%' },
+                    { position: '85% 15%', from: '#3c1a6340', to: 'transparent', colorToPosition: '62%' },
+                    { position: '20% 80%', from: '#192360a1', to: 'transparent', colorToPosition: '43.2%' },
+                    { position: '20% 80%', from: '#19236075', to: 'transparent', colorToPosition: '74.4%' },
                 ],
             })
             .stars({ count: 40, seed: 42, strokeWidth: '1.9px', opacity: 1 })
@@ -157,11 +178,14 @@ export const skyPresets: Record<string, PresetConfig> = {
     storm: (builder) => {
         builder
             .meshGradient({
-                background: '#1a202c',
+                background: '#19202e',
                 layers: [
-                    { position: '70% 25%', from: '#c9d6ff44', to: 'transparent', colorToPosition: '25%' },
-                    { position: '30% 30%', from: '#3a4458cc', to: 'transparent', colorToPosition: '60%' },
-                    { position: '80% 100%', from: '#0c1018', to: 'transparent', colorToPosition: '55%' },
+                    { position: '70% 25%', from: '#c7d6ff2d', to: 'transparent', colorToPosition: '18%' },
+                    { position: '70% 25%', from: '#c7d6ff1c', to: 'transparent', colorToPosition: '31%' },
+                    { position: '30% 30%', from: '#38445ba1', to: 'transparent', colorToPosition: '43.2%' },
+                    { position: '30% 30%', from: '#38445b75', to: 'transparent', colorToPosition: '74.4%' },
+                    { position: '80% 100%', from: '#0b1019ec', to: 'transparent', colorToPosition: '39.6%' },
+                    { position: '80% 100%', from: '#0b1019cb', to: 'transparent', colorToPosition: '68.2%' },
                 ],
             })
             .grain({ intensity: 1.3 })
@@ -172,9 +196,12 @@ export const skyPresets: Record<string, PresetConfig> = {
             .meshGradient({
                 background: '#c4c9ce',
                 layers: [
-                    { position: '30% 30%', from: '#f4f6f8ee', to: 'transparent', colorToPosition: '55%' },
-                    { position: '80% 60%', from: '#e6e9ecdd', to: 'transparent', colorToPosition: '50%' },
-                    { position: '95% 100%', from: '#a3abb3aa', to: 'transparent', colorToPosition: '45%' },
+                    { position: '30% 30%', from: '#f4f6f8cf', to: 'transparent', colorToPosition: '39.6%' },
+                    { position: '30% 30%', from: '#f4f6f8a4', to: 'transparent', colorToPosition: '68.2%' },
+                    { position: '80% 60%', from: '#e6e9ecb6', to: 'transparent', colorToPosition: '36%' },
+                    { position: '80% 60%', from: '#e6e9ec88', to: 'transparent', colorToPosition: '62%' },
+                    { position: '95% 100%', from: '#a2abb47e', to: 'transparent', colorToPosition: '32.4%' },
+                    { position: '95% 100%', from: '#a2abb457', to: 'transparent', colorToPosition: '55.8%' },
                 ],
             })
             .grain({ intensity: 0.8 })
@@ -182,11 +209,14 @@ export const skyPresets: Record<string, PresetConfig> = {
     rain: (builder) => {
         builder
             .meshGradient({
-                background: '#2c3a4b',
+                background: '#2a3a4e',
                 layers: [
-                    { position: '30% 10%', from: '#8aa4bf66', to: 'transparent', colorToPosition: '45%' },
-                    { position: '40% 40%', from: '#4f6a85cc', to: 'transparent', colorToPosition: '60%' },
-                    { position: '90% 100%', from: '#18212c', to: 'transparent', colorToPosition: '55%' },
+                    { position: '30% 10%', from: '#86a4c445', to: 'transparent', colorToPosition: '32.4%' },
+                    { position: '30% 10%', from: '#86a4c42d', to: 'transparent', colorToPosition: '55.8%' },
+                    { position: '40% 40%', from: '#4b6a8aa1', to: 'transparent', colorToPosition: '43.2%' },
+                    { position: '40% 40%', from: '#4b6a8a75', to: 'transparent', colorToPosition: '74.4%' },
+                    { position: '90% 100%', from: '#17212eec', to: 'transparent', colorToPosition: '39.6%' },
+                    { position: '90% 100%', from: '#17212ecb', to: 'transparent', colorToPosition: '68.2%' },
                 ],
             })
             .noise({ octaves: 3, opacity: 0.1, scale: 0.8 })
@@ -194,10 +224,12 @@ export const skyPresets: Record<string, PresetConfig> = {
     snowfall: (builder) => {
         builder
             .meshGradient({
-                background: '#aebfd3',
+                background: '#acbfd6',
                 layers: [
-                    { position: '30% 20%', from: '#eef4fbdd', to: 'transparent', colorToPosition: '55%' },
-                    { position: '90% 100%', from: '#8ea3bdcc', to: 'transparent', colorToPosition: '55%' },
+                    { position: '30% 20%', from: '#eef4fbb6', to: 'transparent', colorToPosition: '39.6%' },
+                    { position: '30% 20%', from: '#eef4fb88', to: 'transparent', colorToPosition: '68.2%' },
+                    { position: '90% 100%', from: '#8ba3c1a1', to: 'transparent', colorToPosition: '39.6%' },
+                    { position: '90% 100%', from: '#8ba3c175', to: 'transparent', colorToPosition: '68.2%' },
                 ],
             })
             .stars({ count: 36, seed: 11, strokeWidth: '2.7px', opacity: 1 })
@@ -205,11 +237,14 @@ export const skyPresets: Record<string, PresetConfig> = {
     overcast: (builder) => {
         builder
             .meshGradient({
-                background: '#8a949f',
+                background: '#8994a1',
                 layers: [
-                    { position: '30% 15%', from: '#dde2e7cc', to: 'transparent', colorToPosition: '55%' },
-                    { position: '80% 40%', from: '#c3cad1aa', to: 'transparent', colorToPosition: '45%' },
-                    { position: '90% 110%', from: '#5f6872', to: 'transparent', colorToPosition: '55%' },
+                    { position: '30% 15%', from: '#dde2e7a1', to: 'transparent', colorToPosition: '39.6%' },
+                    { position: '30% 15%', from: '#dde2e775', to: 'transparent', colorToPosition: '68.2%' },
+                    { position: '80% 40%', from: '#c2cad27e', to: 'transparent', colorToPosition: '32.4%' },
+                    { position: '80% 40%', from: '#c2cad257', to: 'transparent', colorToPosition: '55.8%' },
+                    { position: '90% 110%', from: '#5e6874ec', to: 'transparent', colorToPosition: '39.6%' },
+                    { position: '90% 110%', from: '#5e6874cb', to: 'transparent', colorToPosition: '68.2%' },
                 ],
             })
             .grain({ intensity: 0.8 })
@@ -217,11 +252,14 @@ export const skyPresets: Record<string, PresetConfig> = {
     monsoon: (builder) => {
         builder
             .meshGradient({
-                background: '#1d3836',
+                background: '#183937',
                 layers: [
-                    { position: '25% 15%', from: '#7aa59f66', to: 'transparent', colorToPosition: '45%' },
-                    { position: '40% 40%', from: '#3d6b66cc', to: 'transparent', colorToPosition: '60%' },
-                    { position: '90% 100%', from: '#0c1c1b', to: 'transparent', colorToPosition: '55%' },
+                    { position: '25% 15%', from: '#74a7a045', to: 'transparent', colorToPosition: '32.4%' },
+                    { position: '25% 15%', from: '#74a7a02d', to: 'transparent', colorToPosition: '55.8%' },
+                    { position: '40% 40%', from: '#356c67a1', to: 'transparent', colorToPosition: '43.2%' },
+                    { position: '40% 40%', from: '#356c6775', to: 'transparent', colorToPosition: '74.4%' },
+                    { position: '90% 100%', from: '#091c1bec', to: 'transparent', colorToPosition: '39.6%' },
+                    { position: '90% 100%', from: '#091c1bcb', to: 'transparent', colorToPosition: '68.2%' },
                 ],
             })
             .grain({ intensity: 1 })
@@ -230,7 +268,10 @@ export const skyPresets: Record<string, PresetConfig> = {
         builder
             .meshGradient({
                 background: 'transparent',
-                layers: [{ position: '50% 50%', from: '#ffffffaa', to: 'transparent', colorToPosition: '45%' }],
+                layers: [
+                    { position: '50% 50%', from: '#ffffff7e', to: 'transparent', colorToPosition: '32.4%' },
+                    { position: '50% 50%', from: '#ffffff57', to: 'transparent', colorToPosition: '55.8%' },
+                ],
             })
             .linearGradient({
                 angle: '120deg',
@@ -249,7 +290,10 @@ export const skyPresets: Record<string, PresetConfig> = {
         builder
             .meshGradient({
                 background: 'transparent',
-                layers: [{ position: '50% 50%', from: '#ffffffcc', to: 'transparent', colorToPosition: '30%' }],
+                layers: [
+                    { position: '50% 50%', from: '#ffffffa1', to: 'transparent', colorToPosition: '21.6%' },
+                    { position: '50% 50%', from: '#ffffff75', to: 'transparent', colorToPosition: '37.2%' },
+                ],
             })
             .linearGradient({
                 angle: '180deg',
@@ -264,23 +308,30 @@ export const skyPresets: Record<string, PresetConfig> = {
     },
     'cloud-nine': (builder) => {
         builder.meshGradient({
-            background: '#c9e3ff',
+            background: '#c5e3ff',
             layers: [
-                { position: '20% 30%', from: '#ffffffee', to: 'transparent', colorToPosition: '40%' },
-                { position: '75% 20%', from: '#ffffffdd', to: 'transparent', colorToPosition: '40%' },
-                { position: '60% 85%', from: '#f0e6ffcc', to: 'transparent', colorToPosition: '50%' },
-                { position: '10% 90%', from: '#ffffffcc', to: 'transparent', colorToPosition: '40%' },
+                { position: '20% 30%', from: '#ffffffcf', to: 'transparent', colorToPosition: '28.8%' },
+                { position: '20% 30%', from: '#ffffffa4', to: 'transparent', colorToPosition: '49.6%' },
+                { position: '75% 20%', from: '#ffffffb6', to: 'transparent', colorToPosition: '28.8%' },
+                { position: '75% 20%', from: '#ffffff88', to: 'transparent', colorToPosition: '49.6%' },
+                { position: '60% 85%', from: '#f1e5ffa1', to: 'transparent', colorToPosition: '36%' },
+                { position: '60% 85%', from: '#f1e5ff75', to: 'transparent', colorToPosition: '62%' },
+                { position: '10% 90%', from: '#ffffffa1', to: 'transparent', colorToPosition: '28.8%' },
+                { position: '10% 90%', from: '#ffffff75', to: 'transparent', colorToPosition: '49.6%' },
             ],
         })
     },
     solstice: (builder) => {
         builder
             .meshGradient({
-                background: '#ff9a5c',
+                background: '#ff9447',
                 layers: [
-                    { position: '30% 25%', from: '#ffe08add', to: 'transparent', colorToPosition: '50%' },
-                    { position: '85% 80%', from: '#ff5e7ecc', to: 'transparent', colorToPosition: '55%' },
-                    { position: '80% 15%', from: '#ffd1a8', to: 'transparent', colorToPosition: '40%' },
+                    { position: '30% 25%', from: '#ffdf78b6', to: 'transparent', colorToPosition: '36%' },
+                    { position: '30% 25%', from: '#ffdf7888', to: 'transparent', colorToPosition: '62%' },
+                    { position: '85% 80%', from: '#ff4b79a1', to: 'transparent', colorToPosition: '39.6%' },
+                    { position: '85% 80%', from: '#ff4b7975', to: 'transparent', colorToPosition: '68.2%' },
+                    { position: '80% 15%', from: '#ffcf9fec', to: 'transparent', colorToPosition: '28.8%' },
+                    { position: '80% 15%', from: '#ffcf9fcb', to: 'transparent', colorToPosition: '49.6%' },
                 ],
             })
             .grain({ intensity: 0.6 })
