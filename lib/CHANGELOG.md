@@ -1,5 +1,11 @@
 # xeerpe
 
+## 1.1.3
+
+### Patch Changes
+
+- [`9c823fa`](https://github.com/nicolacentonze/xeerpe/commit/9c823faf4003d85ad80a4a6a4637648df59395a4) Thanks [@nicolacentonze](https://github.com/nicolacentonze)! - Rename three presets, with the same look: `champagne` is now `pale-gold`, `champagne-silk` is now `pale-gold-silk` and `lava-lamp` is now `lava-glow`. The light aqua `#81d8d0` is no longer in the `colors` palette: use the hex value instead
+
 ## 1.1.2
 
 ### Patch Changes
