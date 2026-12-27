@@ -1,5 +1,11 @@
 # xeerpe
 
+## 1.1.1
+
+### Patch Changes
+
+- [`85d4ec1`](https://github.com/nicolacentonze/xeerpe/commit/85d4ec115be2ff22839f3e0a1c6d96000ea0cbed) Thanks [@nicolacentonze](https://github.com/nicolacentonze)! - Add the `waves` pattern: waves with a configurable angle, length, amplitude, spacing and thickness
+
 ## 1.1.0
 
 ### Minor Changes
