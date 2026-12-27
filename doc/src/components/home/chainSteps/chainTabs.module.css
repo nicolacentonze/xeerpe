@@ -17,6 +17,9 @@
 @media (max-width: 900px) {
     .list {
         align-self: center;
+        flex-wrap: wrap;
+        justify-content: center;
+        border-radius: var(--radius-xl);
     }
 }
 
