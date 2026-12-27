@@ -1,4 +1,4 @@
-export type PatternType = 'dots' | 'grid' | 'stars' | 'rays' | 'lines'
+export type PatternType = 'dots' | 'grid' | 'stars' | 'rays' | 'lines' | 'waves'
 
 export interface PatterBaseOptions {
     color?: string
@@ -36,4 +36,10 @@ export interface LinesOptions extends PatterBaseOptions {
     spacing?: string
 }
 
-export type PatternOptions = DotsOptions | GridOptions | StarsOptions | RaysOptions | LinesOptions
+export interface WavesOptions extends PatterBaseOptions {
+    angle?: string
+    spacing?: string
+    amplitude?: string
+}
+
+export type PatternOptions = DotsOptions | GridOptions | StarsOptions | RaysOptions | LinesOptions | WavesOptions

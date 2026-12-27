@@ -18,6 +18,7 @@ import {
     StarsOptions,
     RaysOptions,
     LinesOptions,
+    WavesOptions,
     AnimationOptions,
     AnimationType,
     AnimationRange,
@@ -145,6 +146,10 @@ export class Builder {
 
     lines(options: LinesOptions = {}): this {
         return this.pattern('lines', options)
+    }
+
+    waves(options: WavesOptions = {}): this {
+        return this.pattern('waves', options)
     }
 
     pulse(options: AnimationOptions = {}): this {
