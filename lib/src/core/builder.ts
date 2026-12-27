@@ -17,6 +17,7 @@ import {
     GridOptions,
     StarsOptions,
     RaysOptions,
+    LinesOptions,
     AnimationOptions,
     AnimationType,
     AnimationRange,
@@ -142,6 +143,10 @@ export class Builder {
         return this.pattern('rays', options)
     }
 
+    lines(options: LinesOptions = {}): this {
+        return this.pattern('lines', options)
+    }
+
     pulse(options: AnimationOptions = {}): this {
         return this.animation('pulse', options)
     }
@@ -187,8 +192,11 @@ export class Builder {
             animation: [],
         }
 
+        const slidesPatterns = this.slidesPatterns()
+
         this._layers.forEach((layer: BuilderLayer) => {
-            grouped[layer.type].push(layer.properties)
+            const { type, properties, slidingSize } = layer
+            grouped[type].push(slidingSize && slidesPatterns ? { ...properties, backgroundSize: slidingSize } : properties)
         })
 
         const style: Record<string, string> = {}
@@ -249,6 +257,12 @@ export class Builder {
                     .reduce((total, image) => total + countTopLevelItems(image), 0),
             }))
             .filter(({ count }) => count > 0)
+    }
+
+    private slidesPatterns(): boolean {
+        return this._layers.some(
+            ({ animationType, target }) => animationType && LAYER_ANIMATIONS[animationType]?.position && target !== 'gradients',
+        )
     }
 
     private slidingGradientSize(): string | undefined {

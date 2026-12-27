@@ -3,12 +3,13 @@ import {
     CSSProperties,
     DotsOptions,
     GridOptions,
+    LinesOptions,
     PatternOptions,
     PatternType,
     RaysOptions,
     StarsOptions,
 } from '../models/index.ts'
-import { parseLength, withAlpha } from '../utils/index.ts'
+import { angleToRadians, parseLength, withAlpha } from '../utils/index.ts'
 import { isValidAngle, isValidCSSPosition } from '../validations/index.ts'
 
 const toDataUrl = (svg: string): string => `url("data:image/svg+xml,${encodeURIComponent(svg)}")`
@@ -81,6 +82,29 @@ export const raysBuilder = (options: RaysOptions): string => {
     return `repeating-conic-gradient(from ${from} at ${at}, ${c} 0deg ${half}deg, ${background} ${half}deg ${+step.toFixed(4)}deg)`
 }
 
+export const linesBuilder = (options: LinesOptions): string => {
+    const { color = '#000000', background = 'transparent', angle = '45deg', spacing = '12px', opacity, strokeWidth = '1px' } = options
+
+    const c = withAlpha(color, opacity, 0.15)
+    const gap = parseLength(spacing)
+    const line = parseLength(strokeWidth)
+    const direction = isValidAngle(angle) ? angle : '45deg'
+    const end = `${line.value}${line.unit}`
+
+    return `repeating-linear-gradient(${direction}, ${background} 0, ${c} 0.5px ${end}, ${background} calc(${end} + 0.5px) ${gap.value}${gap.unit})`
+}
+
+export const linesTileSize = ({ angle = '45deg', spacing = '12px', strokeWidth = '1px' }: LinesOptions): string | undefined => {
+    const gap = parseLength(spacing)
+    if (gap.unit === '%' || parseLength(strokeWidth).unit === '%') return undefined
+
+    const radians = angleToRadians(isValidAngle(angle) ? angle : '45deg')
+    const side = (projection: number) =>
+        Math.abs(projection) < 1e-6 ? '100%' : `${+(gap.value / Math.abs(projection)).toFixed(4)}${gap.unit}`
+
+    return `${side(Math.sin(radians))} ${side(Math.cos(radians))}`
+}
+
 export const buildPatternByType = (type: PatternType, options: PatternOptions): string => {
     switch (type) {
         case 'dots':
@@ -91,6 +115,8 @@ export const buildPatternByType = (type: PatternType, options: PatternOptions): 
             return starsBuilder(options as StarsOptions)
         case 'rays':
             return raysBuilder(options as RaysOptions)
+        case 'lines':
+            return linesBuilder(options as LinesOptions)
         default:
             throw new Error(`Unknown pattern type: ${type}`)
     }
@@ -102,5 +128,7 @@ export const buildPatternLayer = (type: PatternType, options: PatternOptions): B
         backgroundSize: options.backgroundSize ?? 'auto',
     }
 
-    return { type: 'pattern', properties }
+    const slidingSize = type === 'lines' && properties.backgroundSize === 'auto' ? linesTileSize(options as LinesOptions) : undefined
+
+    return { type: 'pattern', properties, slidingSize }
 }

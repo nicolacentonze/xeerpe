@@ -68,6 +68,8 @@
     "grid",
     "stars",
     "rays",
+    "lines",
+    "stripes",
     "blur",
     "backdrop-filter",
     "presets",

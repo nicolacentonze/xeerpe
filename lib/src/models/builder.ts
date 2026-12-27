@@ -16,6 +16,7 @@ export interface CSSProperties {
 export interface BuilderLayer {
     type: LayerType
     properties: CSSProperties
+    slidingSize?: string
     animationType?: AnimationType
     target?: AnimationTarget
 }

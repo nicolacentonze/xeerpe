@@ -64,6 +64,18 @@ export const parseLength = (input: string): CSSLength => {
     return { value: parseFloat(value), unit: unit || 'px' }
 }
 
+const RADIANS_PER_UNIT: Record<string, number> = {
+    deg: Math.PI / 180,
+    grad: Math.PI / 200,
+    rad: 1,
+    turn: 2 * Math.PI,
+}
+
+export const angleToRadians = (angle: string): number => {
+    const { value, unit } = parseLength(angle)
+    return value * RADIANS_PER_UNIT[unit]
+}
+
 export const resolveColor = (value: string | null | undefined, defaultColor = 'transparent'): string => {
     if (value == null) return defaultColor
     if (!isValidColor(value)) {
