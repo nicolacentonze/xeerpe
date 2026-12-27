@@ -1,4 +1,4 @@
-# xeerpe API reference (v1.0.9)
+# xeerpe API reference (v1.1.0)
 
 > Generated file. Do not edit by hand.
 

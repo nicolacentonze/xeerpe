@@ -1,4 +1,4 @@
-# xeerpe presets (229, v1.0.9)
+# xeerpe presets (229, v1.1.0)
 
 > Generated file. Do not edit by hand.
 

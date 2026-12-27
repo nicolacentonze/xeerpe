@@ -1,5 +1,11 @@
 # xeerpe
 
+## 1.1.0
+
+### Minor Changes
+
+- [`5b0db69`](https://github.com/nicolacentonze/xeerpe/commit/5b0db698d926c9839d7b81886603f50b9e16f7c2) Thanks [@nicolacentonze](https://github.com/nicolacentonze)! - Add the `lines` pattern: parallel lines with a configurable angle, thickness and spacing
+
 ## 1.0.9
 
 ### Patch Changes
