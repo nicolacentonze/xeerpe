@@ -1,5 +1,6 @@
 {
   "name": "xeerpe",
+  "displayName": "xeerpe",
   "description": "Skill for building CSS backgrounds and gradient text with the xeerpe library: chainable Builder API, presets, animations and recipes.",
   "version": "1.1.2",
   "author": {
