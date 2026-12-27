@@ -1,5 +1,11 @@
 # xeerpe
 
+## 1.1.4
+
+### Patch Changes
+
+- [`937fc6c`](https://github.com/nicolacentonze/xeerpe/commit/937fc6cdb0b319da15b2cb56c6f52cca0dc1fad1) Thanks [@nicolacentonze](https://github.com/nicolacentonze)! - Move the Claude plugin icon to the plugin root and add the author link to its manifest
+
 ## 1.1.3
 
 ### Patch Changes
